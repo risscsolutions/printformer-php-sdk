@@ -78,6 +78,6 @@ final class Printformer implements IPrintformer
 
     public function validateConfiguration(): bool
     {
-        return $this->clientFactory()->tenant()->show()->identifier === $this->config->get('identifier');
+        return $this->clientFactory()->tenant()->show()->identifier === $this->config['identifier'];
     }
 }

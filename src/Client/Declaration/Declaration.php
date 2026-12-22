@@ -14,10 +14,17 @@ use Rissc\Printformer\Client\Resource;
 use Rissc\Printformer\Util\AccessPropertiesAsArray;
 use Rissc\Printformer\Util\Util;
 
+/**
+ * @phpstan-consistent-constructor
+ */
 class Declaration implements Resource
 {
     use AccessPropertiesAsArray;
 
+    /**
+     * @param array<int, QuantifiedIngredient> $ingredients
+     * @param array<int, Nutrition> $nutritionInformation
+     */
     public function __construct(
         public string $identifier,
         public string $label,

@@ -11,7 +11,10 @@ namespace Rissc\Printformer\Util;
 
 class Util
 {
-    public static function get(array|object $target, string $key)
+    /**
+     * @param array<string, mixed>|object $target
+     */
+    public static function get(array|object $target, string $key): mixed
     {
         $key = explode('.', $key);
 

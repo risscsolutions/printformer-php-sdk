@@ -24,7 +24,7 @@ class Proxy extends Base implements WebHookClient
         parent::__construct($badRequestHandler);
     }
 
-    public function create(array $data = []): WebHook
+    public function create(array $data): WebHook
     {
         return $this->wrap(fn(): WebHook => $this->client->create($data));
     }

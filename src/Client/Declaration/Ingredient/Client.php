@@ -19,7 +19,7 @@ use Rissc\Printformer\Util\BuildsResourcePaths;
  */
 class Client extends ResourceClient implements IngredientClient
 {
-    /** @uses ListsResources<Ingredient> */
+    /** @use ListsResources<Ingredient> */
     use ListsResources;
     use BuildsResourcePaths;
 

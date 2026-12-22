@@ -12,6 +12,9 @@ namespace Rissc\Printformer\Client\Declaration\Ingredient;
 use Rissc\Printformer\Client\Resource;
 use Rissc\Printformer\Util\AccessPropertiesAsArray;
 
+/**
+ * @phpstan-consistent-constructor
+ */
 class Ingredient implements Resource
 {
     use AccessPropertiesAsArray;

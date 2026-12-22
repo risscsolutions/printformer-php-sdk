@@ -102,7 +102,7 @@ final class HTTPClient
 
         try {
             foreach ($parts as $part) {
-                $name = self::sanitizeHeaderPart((string)($part['name'] ?? ''));
+                $name = self::sanitizeHeaderPart((string)$part['name']);
                 fwrite($body, sprintf("--%s\r\n", $boundary));
                 fwrite($body, isset($part['filename'])
                     ? sprintf(
@@ -112,7 +112,7 @@ final class HTTPClient
                     )
                     : sprintf('Content-Disposition: form-data; name="%s"' . "\r\n", $name));
                 fwrite($body, "\r\n");
-                self::copyPartContents($body, $part['contents'] ?? '');
+                self::copyPartContents($body, $part['contents']);
                 fwrite($body, "\r\n");
             }
             fwrite($body, sprintf("--%s--\r\n", $boundary));
@@ -130,6 +130,8 @@ final class HTTPClient
      * never corrupt the body framing. Stream/resource parts are not scanned, since that
      * would require reading them into memory; a 40-character random boundary colliding
      * with payload content is practically impossible.
+     *
+     * @param array<array{name: string, contents: string|resource|StreamInterface, filename?: string}> $parts
      */
     private function pickBoundary(array $parts): string
     {

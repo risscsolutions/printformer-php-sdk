@@ -22,6 +22,7 @@ class Client extends \Rissc\Printformer\Client\Client implements UtilClient
         parent::__construct($http, 'util');
     }
 
+    /** @param array<string> $drafts */
     public function reAssemble(array $drafts, string $callbackURL): void
     {
         $this->post($this->path . '/pdf/re-assemble', compact('drafts', 'callbackURL'));

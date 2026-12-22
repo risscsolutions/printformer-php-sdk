@@ -22,6 +22,7 @@ class Proxy extends Base implements UtilClient
         parent::__construct($badRequestHandler);
     }
 
+    /** @param array<string> $drafts */
     public function reAssemble(array $drafts, string $callbackURL): void
     {
         $this->wrap(fn() => $this->client->reAssemble($drafts, $callbackURL));

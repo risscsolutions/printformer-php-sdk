@@ -31,6 +31,9 @@ final class TokenBuilder implements \Stringable
     public bool $withJTI = false;
     public \DateTimeImmutable $expiresAt;
 
+    /**
+     * @param array{base_uri: string, identifier: string, api_key: string} $config
+     */
     public function __construct(private array $config)
     {
     }

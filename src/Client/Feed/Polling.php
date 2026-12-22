@@ -12,31 +12,34 @@ namespace Rissc\Printformer\Client\Feed;
 use Rissc\Printformer\Util\AccessPropertiesAsArray;
 
 /**
- * @implements \ArrayAccess<string, bool|int>
+ * @implements \ArrayAccess<string, bool|int|string>
  */
 final class Polling implements \ArrayAccess
 {
     use AccessPropertiesAsArray;
 
     public function __construct(
-        public bool   $enabled,
-        public string $interval,
-        public bool   $dropBeforeImport,
+        public bool       $enabled,
+        public int|string $interval,
+        public bool       $dropBeforeImport,
     )
     {
     }
 
-    /** @param array{enabled: bool, interval: int, dropBeforeImport: bool} $data */
+    /** @param array{enabled: bool, interval: int|string, dropBeforeImport: bool} $data */
     public static function fromArray(array $data): static
     {
         return new static(
-            $data['enabled'] ?? null,
-            $data['interval'] ?? null,
-            $data['dropBeforeImport'] ?? null,
+            $data['enabled'],
+            $data['interval'],
+            $data['dropBeforeImport'],
         );
     }
 
-    public function toArray()
+    /**
+     * @return array<string, string|int|bool>
+     */
+    public function toArray(): array
     {
         return [
             'enabled' => $this->enabled,

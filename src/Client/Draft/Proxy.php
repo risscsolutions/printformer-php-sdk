@@ -63,7 +63,7 @@ class Proxy extends Base implements DraftClient
 
     public function deliver(string|Draft $draft): void
     {
-        $this->wrap(fn(): array => $this->client->deliver($draft));
+        $this->wrap(fn() => $this->client->deliver($draft));
     }
 
     public function pageInfo(string|Draft $draft, string $usage, ?int $row = null, ?string $unit = null): PageInfo

@@ -18,10 +18,10 @@ class QuantifiedIngredient extends Ingredient
         string        $allergenic,
         string        $comment,
 
-        public string $quantity,
-        public string $divider,
-        public string $order,
-        public string $dataKey,
+        public string $quantity = '',
+        public string $divider = '',
+        public string $order = '',
+        public string $dataKey = '',
     )
     {
         parent::__construct($identifier, $label, $short, $allergenic, $comment);

@@ -19,10 +19,10 @@ class Nutrition extends Ingredient
         string        $short,
         string        $allergenic,
         string        $comment,
-        public string $quantity,
-        public string $dailyRequirement,
-        public string $order,
-        public string $dataKey,
+        public string $quantity = '',
+        public string $dailyRequirement = '',
+        public string $order = '',
+        public string $dataKey = '',
     )
     {
         parent::__construct($identifier, $label, $short, $allergenic, $comment);
