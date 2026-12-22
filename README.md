@@ -13,6 +13,21 @@
 composer require risscsolutions/printformer-php-sdk
 ```
 
+The SDK only depends on the PSR-7/PSR-18/PSR-17 interfaces. An HTTP client implementation is needed at runtime: the guzzle fallback is automatically used if installed, so install it alongside the SDK:
+
+```bash
+composer require guzzlehttp/guzzle
+```
+
+Alternatively, provide your own PSR-18 client and PSR-17 factories explicitly:
+
+```php
+$printformer = new Printformer($config, $psr18Client, $requestFactory, $streamFactory, $uriFactory);
+```
+
+See [UPGRADE.md](UPGRADE.md) for breaking changes when upgrading from a version that
+hard-required guzzlehttp/guzzle.
+
 ## Usage
 
 ### Create a new Instance of the printformer-SDK

@@ -29,8 +29,8 @@ final class PageInfo implements \ArrayAccess
     public static function fromArray(array $data): PageInfo
     {
         return new PageInfo(
-            $data['pages'] ?? null,
-            $data['dimensions'] ?? null,
+            $data['pages'],
+            $data['dimensions'],
         );
     }
 }

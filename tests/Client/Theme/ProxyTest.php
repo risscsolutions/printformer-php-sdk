@@ -9,7 +9,7 @@
 
 namespace Rissc\Printformer\Tests\Client\Theme;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Client\BadRequestHandler;
 use Rissc\Printformer\Client\Theme\Proxy;
 use Rissc\Printformer\Client\Theme\ThemeClient;

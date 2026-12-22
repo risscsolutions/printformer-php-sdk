@@ -20,6 +20,9 @@ abstract class Base implements \Stringable
     use BuildsResourcePaths;
     use UnwrapsResourceIdentifier;
 
+    /**
+     * @param array{base_uri: string, identifier: string, api_key: string} $config
+     */
     public function __construct(
         protected array        $config,
         protected TokenBuilder $tokenBuilder

@@ -16,6 +16,7 @@ use Lcobucci\JWT\Signer\Hmac\Sha256;
 use Lcobucci\JWT\Signer\Key\InMemory;
 use Lcobucci\JWT\Validation\Constraint\LooseValidAt;
 use Lcobucci\JWT\Validation\Constraint\SignedWith;
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Rissc\Printformer\Client\User\User;
 use Rissc\Printformer\Url\DraftFiles;
@@ -39,7 +40,7 @@ class DraftFilesTest extends TestCase
         $this->draftFiles = new DraftFiles($config, new TokenBuilder($config));
     }
 
-    public function dataProvider(): \Generator
+    public static function dataProvider(): \Generator
     {
         yield 'preview' => ['preview', 'low-res'];
         yield 'idmlPackage' => ['idmlPackage', 'idml-package'];
@@ -48,7 +49,7 @@ class DraftFilesTest extends TestCase
         yield 'x3d' => ['x3d', 'x3d'];
     }
 
-    /** @dataProvider dataProvider */
+    #[DataProvider('dataProvider')]
     public function testUrlCreation(string $method, string $pathSegment): void
     {
         $configuration = Configuration::forSymmetricSigner(

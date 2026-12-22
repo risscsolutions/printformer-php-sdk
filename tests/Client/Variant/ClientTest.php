@@ -10,9 +10,9 @@
 namespace Rissc\Printformer\Tests\Client\Variant;
 
 use GuzzleHttp\Psr7\Response;
-use GuzzleHttp\ClientInterface as HTTPClient;
 use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\RequestInterface;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Client\Variant\Client;
 use Rissc\Printformer\Client\Variant\Color;
 use Rissc\Printformer\Client\Variant\Image;

@@ -9,10 +9,7 @@
 
 namespace Rissc\Printformer\Client\MasterTemplate;
 
-use GuzzleHttp\Utils;
-use Psr\Http\Message\ResponseInterface;
 use Rissc\Printformer\Client\ListsResources;
-use Rissc\Printformer\Client\PaginationMeta;
 use Rissc\Printformer\Client\Paginator;
 use Rissc\Printformer\Client\ResourceClient;
 
@@ -45,19 +42,5 @@ class Client extends ResourceClient implements MasterTemplateClient
     public function show(string|MasterTemplate $template): MasterTemplate
     {
         return $this->showResource($template);
-    }
-
-    /**
-     * @param ResponseInterface $response
-     * @return Paginator<array>
-     */
-    protected function arrayPaginatorFromResponse(ResponseInterface $response): Paginator
-    {
-        $responseBody = Utils::jsonDecode($response->getBody()->getContents(), true);
-        return new Paginator(
-            $responseBody['data'],
-            PaginationMeta::fromArray($responseBody['meta']),
-            $this,
-        );
     }
 }

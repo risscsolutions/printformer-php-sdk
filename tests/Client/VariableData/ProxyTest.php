@@ -9,7 +9,7 @@
 
 namespace Rissc\Printformer\Tests\Client\VariableData;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Client\BadRequestHandler;
 use Rissc\Printformer\Client\VariableData\Proxy;
 use Rissc\Printformer\Client\VariableData\VariableDataClient;

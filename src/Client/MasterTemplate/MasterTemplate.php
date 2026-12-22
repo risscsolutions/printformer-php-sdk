@@ -21,6 +21,9 @@ final class MasterTemplate implements Resource
      * @param array<GroupMember> $groupMembers
      * @param array<string, scalar> $customAttributes
      */
+    /**
+     * @param array<int, array<string, mixed>> $variants
+     */
     public function __construct(
         public string         $identifier,
         public string         $name,
@@ -37,6 +40,7 @@ final class MasterTemplate implements Resource
         /** @var array<string> $dataKeys */
         public array          $dataKeys,
         public string         $updatedAt,
+        /** @var array<int, array<string, mixed>> $variants */
         public array          $variants,
         public ?string        $previewUrl,
     )

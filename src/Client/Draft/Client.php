@@ -9,7 +9,6 @@
 
 namespace Rissc\Printformer\Client\Draft;
 
-use GuzzleHttp\Utils;
 use Rissc\Printformer\Client\DestroysResources;
 use Rissc\Printformer\Client\ListsResources;
 use Rissc\Printformer\Client\Resource;
@@ -55,7 +54,7 @@ class Client extends ResourceClient implements DraftClient
 
     public function claim(string|User $user, array $drafts, bool $dryRun = false): array
     {
-        return Utils::jsonDecode(
+        return json_decode(
             $this
                 ->post($this->buildPath('claim'), [
                     'user_identifier' => static::unwrapResource($user),
@@ -64,7 +63,9 @@ class Client extends ResourceClient implements DraftClient
                 ])
                 ->getBody()
                 ->getContents(),
-            true
+            true,
+            512,
+            JSON_THROW_ON_ERROR
         );
     }
 
@@ -77,7 +78,7 @@ class Client extends ResourceClient implements DraftClient
     {
         $path = implode('/', [Draft::getPath(), static::unwrapResource($draft), $usage, 'page-info']);
         $url = $path . '?' . self::buildQuery(compact('row', 'unit'));
-        return PageInfo::fromArray(Utils::jsonDecode($this->get($url)->getBody()->getContents(), true)['data']);
+        return PageInfo::fromArray(json_decode($this->get($url)->getBody()->getContents(), true, 512, JSON_THROW_ON_ERROR)['data']);
     }
 
     public function dataKeyValues(string|Draft $draft, ?int $row = null): array
@@ -87,14 +88,14 @@ class Client extends ResourceClient implements DraftClient
             $url .= '?' . http_build_query(compact('row'));
         }
 
-        return Utils::jsonDecode($this->get($url)->getBody()->getContents(), true)['data'];
+        return json_decode($this->get($url)->getBody()->getContents(), true, 512, JSON_THROW_ON_ERROR)['data'];
     }
 
     public function products(string|Draft $draft, string $contentType = 'application/json'): string
     {
         $path = $this->buildPath($draft, 'products');
         return $this->http
-            ->request('GET', $path, ['headers' => ['Accept' => $contentType]])
+            ->get($path, ['Accept' => $contentType])
             ->getBody()
             ->getContents();
     }

@@ -32,13 +32,15 @@ final class Config implements \ArrayAccess
 
     /**
      * @param array{
+     *  delimiter?: string,
      *  separator: string,
-     *  parseHTML: bool,
+     *  parseHTML?: bool,
+     *  parse_html?: bool,
      *  offset: int,
      *  identifierAttribute: string,
      *  polling: array{
      *      enabled: bool,
-     *      interval: int,
+     *      interval: int|string,
      *      dropBeforeImport: bool
      *  },
      *  url?: string,
@@ -55,19 +57,22 @@ final class Config implements \ArrayAccess
     public static function fromArray(array $data): static
     {
         return new static(
-            $data['delimiter'] ?? $data['separator'] ?? null,
+            $data['delimiter'] ?? $data['separator'],
             $data['parseHTML'] ?? $data['parse_html'] ?? false,
-            $data['offset'] ?? null,
-            $data['identifierAttribute'] ?? null,
+            $data['offset'],
+            $data['identifierAttribute'],
             $data['url'] ?? null,
-            Polling::fromArray($data['polling'] ?? []),
+            Polling::fromArray($data['polling']),
             isset($data['connection'])
                 ? Connection::fromArray($data['connection'])
                 : null
         );
     }
 
-    public function toArray()
+    /**
+     * @return array<string, mixed>
+     */
+    public function toArray(): array
     {
         return [
             'separator' => $this->separator,

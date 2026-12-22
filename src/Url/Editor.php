@@ -9,7 +9,7 @@
 
 namespace Rissc\Printformer\Url;
 
-use GuzzleHttp\Psr7\Uri;
+use Rissc\Printformer\Util\Uri;
 use Rissc\Printformer\Client\Draft\Draft;
 
 final class Editor extends Auth
@@ -74,7 +74,7 @@ final class Editor extends Auth
 
         $query = self::buildQuery($params);
 
-        $this->tokenBuilder->redirect = (new Uri($this->config['base_uri']))
+        $this->tokenBuilder->redirect = (Uri::fromString($this->config['base_uri']))
             ->withPath($path)
             ->withQuery($query);
         $this->tokenBuilder->withJTI = true;

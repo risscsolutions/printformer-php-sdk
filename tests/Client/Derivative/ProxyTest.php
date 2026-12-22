@@ -9,7 +9,7 @@
 
 namespace Rissc\Printformer\Tests\Client\Derivative;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Client\BadRequestHandler;
 use Rissc\Printformer\Client\Derivative\DerivativeClient;
 use Rissc\Printformer\Client\Derivative\Proxy;

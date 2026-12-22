@@ -9,10 +9,10 @@
 
 namespace Rissc\Printformer\Tests\Client\Theme;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
 use GuzzleHttp\Psr7\Response;
 use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\RequestInterface;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Client\Theme\Client;
 use Rissc\Printformer\Client\Theme\Theme;
 use Rissc\Printformer\Client\Theme\ThemeClient;

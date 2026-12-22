@@ -30,10 +30,10 @@ class ValidationResult implements \ArrayAccess
     public static function fromArray(array $data): ValidationResult
     {
         return new ValidationResult(
-            $data['row'] ?? null,
-            $data['page'] ?? null,
-            $data['message'] ?? null,
-            $data['severity'] ?? null,
+            $data['row'],
+            $data['page'],
+            $data['message'],
+            $data['severity'],
         );
     }
 }

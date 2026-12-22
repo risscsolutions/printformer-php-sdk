@@ -44,7 +44,7 @@ class DraftBuilder
     /** @var array<int|string>|null */
     private ?array $availableVariantVersions = null;
 
-    private ?int $variant = null;
+    private int|string|null $variant = null;
     private ?int $variantVersion = null;
     private ?string $declarationIdentifier = null;
     private bool $remoteAcl = false;
@@ -153,7 +153,7 @@ class DraftBuilder
 
     public function variant(int|Variant|null $variant): DraftBuilder
     {
-        $this->variant = static::unwrapOptionalResource($variant);
+        $this->variant = is_int($variant) ? $variant : static::unwrapOptionalResource($variant);
         return $this;
     }
 
@@ -201,7 +201,7 @@ class DraftBuilder
     }
 
     /** @param array{width: float, height: float}|float $width */
-    public function addPageDimension(int $page, array|float $width, float $height = null): DraftBuilder
+    public function addPageDimension(int $page, array|float $width, ?float $height = null): DraftBuilder
     {
         if (!$this->pageDimensions) $this->pageDimensions = [];
         $this->pageDimensions[$page - 1] = is_array($width) ? $width : compact('width', 'height');

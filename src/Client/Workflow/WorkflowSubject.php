@@ -30,8 +30,8 @@ final class WorkflowSubject implements \ArrayAccess
     public static function fromArray(array $data): WorkflowSubject
     {
         return new static(
-            $data['type'] ?? null,
-            $data['identifier'] ?? null,
+            $data['type'],
+            $data['identifier'],
         );
     }
 
@@ -40,7 +40,10 @@ final class WorkflowSubject implements \ArrayAccess
         return new WorkflowSubject($resource::getPath(), $resource->getIdentifier());
     }
 
-    public function toArray()
+    /**
+     * @return array<string, string>
+     */
+    public function toArray(): array
     {
         return [
             'type' => $this->type,

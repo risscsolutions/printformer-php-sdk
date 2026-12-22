@@ -9,7 +9,6 @@
 
 namespace Rissc\Printformer\Client\Processing;
 
-use GuzzleHttp\Utils;
 use Psr\Http\Message\ResponseInterface;
 use Rissc\Printformer\Client\Resource;
 use Rissc\Printformer\Client\ResourceClient;
@@ -40,6 +39,6 @@ class Client extends ResourceClient implements ProcessingClient
 
     protected static function resourceFromResponse(ResponseInterface $response): Resource
     {
-        return static::$resource::fromArray(Utils::jsonDecode($response->getBody()->getContents(), true));
+        return static::$resource::fromArray(json_decode($response->getBody()->getContents(), true, 512, JSON_THROW_ON_ERROR));
     }
 }

@@ -33,16 +33,19 @@ final class Connection implements \ArrayAccess
     public static function fromArray(array $data): static
     {
         return new static(
-            $data['host'] ?? null,
-            $data['username'] ?? null,
-            $data['password'] ?? null,
-            $data['path'] ?? null,
-            $data['port'] ?? null,
-            $data['passive'] ?? null,
+            $data['host'],
+            $data['username'],
+            $data['password'],
+            $data['path'],
+            $data['port'],
+            $data['passive'],
         );
     }
 
-    public function toArray()
+    /**
+     * @return array<string, string|int|bool>
+     */
+    public function toArray(): array
     {
         return [
             'host' => $this->host,

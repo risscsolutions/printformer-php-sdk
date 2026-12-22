@@ -28,9 +28,9 @@ final class DraftState implements \ArrayAccess
     public static function fromArray(array $data): static
     {
         return new static(
-            $data['draftId'] ?? null,
-            $data['state'] ?? null,
-            $data['message'] ?? null,
+            $data['draftId'],
+            $data['state'],
+            $data['message'],
         );
     }
 }

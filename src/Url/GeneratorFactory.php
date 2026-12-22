@@ -11,6 +11,9 @@ namespace Rissc\Printformer\Url;
 
 final class GeneratorFactory
 {
+    /**
+     * @param array{base_uri: string, identifier: string, api_key: string} $config
+     */
     public function __construct(private array $config)
     {
     }

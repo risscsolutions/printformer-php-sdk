@@ -9,7 +9,6 @@
 
 namespace Rissc\Printformer\Client\File;
 
-use GuzzleHttp\Utils;
 use Psr\Http\Message\ResponseInterface;
 use Rissc\Printformer\Client\Resource;
 use Rissc\Printformer\Client\ResourceClient;
@@ -24,14 +23,12 @@ class Client extends ResourceClient implements FileClient
 
     public function create(\SplFileInfo $file): File
     {
-        return self::resourceFromResponse($this->http->request('POST', $this->path, [
-            'multipart' => [
-                [
-                    'name' => 'file',
-                    'contents' => file_get_contents($file->getRealPath()),
-                    'filename' => $file->getFilename()
-                ]
-            ],
+        return self::resourceFromResponse($this->http->postMultipart($this->path, [
+            [
+                'name' => 'file',
+                'contents' => fopen($file->getRealPath(), 'rb'),
+                'filename' => $file->getFilename()
+            ]
         ]));
     }
 
@@ -40,6 +37,6 @@ class Client extends ResourceClient implements FileClient
      */
     protected static function resourceFromResponse(ResponseInterface $response): Resource
     {
-        return File::fromArray(Utils::jsonDecode($response->getBody()->getContents(), true));
+        return File::fromArray(json_decode($response->getBody()->getContents(), true, 512, JSON_THROW_ON_ERROR));
     }
 }

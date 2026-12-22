@@ -29,10 +29,10 @@ final class Derivative implements Resource
     public static function fromArray(array $data): static
     {
         return new static(
-            $data['identifier'] ?? null,
-            DerivativeType::fromArray($data['derivativeType'] ?? null),
-            $data['downloadURL'] ?? null,
-            $data['createdAt'] ?? null,
+            $data['identifier'],
+            DerivativeType::fromArray($data['derivativeType']),
+            $data['downloadURL'],
+            $data['createdAt'],
         );
     }
 

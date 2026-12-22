@@ -27,8 +27,8 @@ final class GroupMember implements Resource
     public static function fromArray(array $data): static
     {
         return new static(
-            $data['identifier'] ?? null,
-            $data['name'] ?? null,
+            $data['identifier'],
+            $data['name'],
         );
     }
 

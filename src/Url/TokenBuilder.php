@@ -31,6 +31,9 @@ final class TokenBuilder implements \Stringable
     public bool $withJTI = false;
     public \DateTimeImmutable $expiresAt;
 
+    /**
+     * @param array{base_uri: string, identifier: string, api_key: string} $config
+     */
     public function __construct(private array $config)
     {
     }
@@ -56,15 +59,15 @@ final class TokenBuilder implements \Stringable
             ->issuedAt(new \DateTimeImmutable());
 
         if (isset($this->expiresAt)) {
-            $builder->expiresAt($this->expiresAt);
+            $builder = $builder->expiresAt($this->expiresAt);
         }
 
         if ($this->withJTI) {
-            $builder->withHeader('jti', substr(str_shuffle(md5(microtime())), 0, 16));
+            $builder = $builder->withHeader('jti', substr(str_shuffle(md5(microtime())), 0, 16));
         }
 
         foreach ($this->claims as $claim => $value) {
-            $builder->withClaim($claim, $value);
+            $builder = $builder->withClaim($claim, $value);
         }
 
         return $builder

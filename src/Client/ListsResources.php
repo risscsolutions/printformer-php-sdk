@@ -9,7 +9,6 @@
 
 namespace Rissc\Printformer\Client;
 
-use GuzzleHttp\Utils;
 use Psr\Http\Message\ResponseInterface;
 
 /**
@@ -36,7 +35,7 @@ trait ListsResources
      */
     protected function resourcePaginatorFromResponse(ResponseInterface $response): Paginator
     {
-        $responseBody = Utils::jsonDecode($response->getBody()->getContents(), true);
+        $responseBody = json_decode($response->getBody()->getContents(), true, 512, JSON_THROW_ON_ERROR);
         return new Paginator(
             array_map(static fn(array $object) => static::$resource::fromArray($object), $responseBody['data']),
             PaginationMeta::fromArray($responseBody['meta']),

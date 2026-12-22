@@ -9,10 +9,10 @@
 
 namespace Rissc\Printformer\Tests\Client\VariableData;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
 use GuzzleHttp\Psr7\Response;
 use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\RequestInterface;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Client\VariableData\Client;
 use Rissc\Printformer\Client\VariableData\VariableDataClient;
 use Rissc\Printformer\Tests\Client\TestsHTTPCalls;

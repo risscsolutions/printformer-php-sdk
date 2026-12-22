@@ -9,10 +9,10 @@
 
 namespace Rissc\Printformer\Tests\Client\Derivative;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
 use GuzzleHttp\Psr7\Response;
 use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\RequestInterface;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Client\Derivative\Client;
 use Rissc\Printformer\Client\Derivative\Derivative;
 use Rissc\Printformer\Client\Derivative\DerivativeClient;

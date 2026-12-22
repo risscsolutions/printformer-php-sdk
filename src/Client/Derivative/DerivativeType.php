@@ -28,9 +28,9 @@ final class DerivativeType implements \ArrayAccess
     public static function fromArray(array $data): DerivativeType
     {
         return new DerivativeType(
-            $data['identifier'] ?? null,
-            $data['label'] ?? null,
-            $data['type'] ?? null,
+            $data['identifier'],
+            $data['label'],
+            $data['type'],
         );
     }
 }

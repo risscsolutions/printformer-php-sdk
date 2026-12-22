@@ -12,6 +12,9 @@ namespace Rissc\Printformer\Client\WebHook;
 use Rissc\Printformer\Client\Resource;
 use Rissc\Printformer\Util\AccessPropertiesAsArray;
 
+/**
+ * @phpstan-consistent-constructor
+ */
 class WebHook implements Resource
 {
     use AccessPropertiesAsArray;

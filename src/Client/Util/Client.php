@@ -9,8 +9,8 @@
 
 namespace Rissc\Printformer\Client\Util;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
 use Rissc\Printformer\Client\File\File;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Util\UnwrapsResourceIdentifier;
 
 class Client extends \Rissc\Printformer\Client\Client implements UtilClient
@@ -22,6 +22,7 @@ class Client extends \Rissc\Printformer\Client\Client implements UtilClient
         parent::__construct($http, 'util');
     }
 
+    /** @param array<string> $drafts */
     public function reAssemble(array $drafts, string $callbackURL): void
     {
         $this->post($this->path . '/pdf/re-assemble', compact('drafts', 'callbackURL'));
