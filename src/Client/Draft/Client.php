@@ -88,7 +88,7 @@ class Client extends ResourceClient implements DraftClient
             $url .= '?' . http_build_query(compact('row'));
         }
 
-        return Utils::jsonDecode($this->get($url)->getBody()->getContents(), true)['data'];
+        return json_decode($this->get($url)->getBody()->getContents(), true, 512, JSON_THROW_ON_ERROR)['data'];
     }
 
     public function products(string|Draft $draft, string $contentType = 'application/json'): string
