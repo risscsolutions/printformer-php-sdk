@@ -9,6 +9,8 @@
 
 namespace Rissc\Printformer\Client;
 
+use GuzzleHttp\Client as GuzzleHTTPClient;
+use GuzzleHttp\Psr7\HttpFactory;
 use Rissc\Printformer\Client\Declaration\Client as DeclarationClient;
 use Rissc\Printformer\Client\Declaration\DeclarationClient as DeclarationClientContract;
 use Rissc\Printformer\Client\Declaration\Ingredient\Client as IngredientClient;
@@ -61,23 +63,68 @@ use Rissc\Printformer\Client\Variant\Proxy as VariantProxy;
 use Rissc\Printformer\Client\Workflow\Client as WorkflowClient;
 use Rissc\Printformer\Client\Workflow\Proxy as WorkflowProxy;
 use Rissc\Printformer\Client\Workflow\WorkflowClient as WorkflowClientContract;
-use GuzzleHttp\Client as HTTPClient;
+use Rissc\Printformer\Util\HTTPClient;
+use Psr\Http\Client\ClientInterface;
+use Psr\Http\Message\RequestFactoryInterface;
+use Psr\Http\Message\StreamFactoryInterface;
+use Psr\Http\Message\UriFactoryInterface;
 
 final class ConcreteFactory implements Factory
 {
     private HTTPClient $http;
     private BadRequestHandler $badRequestHandler;
 
-    public function __construct(private array $config)
+    /**
+     * @param array{base_uri: string, identifier: string, api_key: string} $config
+     * @param ClientInterface|null $httpClient a PSR-18 HTTP client implementation
+     * @param RequestFactoryInterface|null $requestFactory a PSR-17 request factory
+     * @param StreamFactoryInterface|null $streamFactory a PSR-17 stream factory
+     * @param UriFactoryInterface|null $uriFactory a PSR-17 URI factory
+     */
+    public function __construct(
+        private array $config,
+        ?ClientInterface $httpClient = null,
+        ?RequestFactoryInterface $requestFactory = null,
+        ?StreamFactoryInterface $streamFactory = null,
+        ?UriFactoryInterface $uriFactory = null
+    )
     {
-        $this->http = new HTTPClient([
-            'base_uri' => sprintf('%s/api-ext/', $this->config['base_uri']),
-            'headers' => [
+        $dependencies = [$httpClient, $requestFactory, $streamFactory, $uriFactory];
+        $allProvided = !in_array(null, $dependencies, true);
+        $anyProvided = !$allProvided && array_filter($dependencies);
+
+        if (!$allProvided && $anyProvided) {
+            throw new \InvalidArgumentException(
+                'Either provide all four dependencies (a PSR-18 HTTP client and PSR-17 request, stream and URI factories) or none of them.'
+            );
+        }
+
+        if (!$allProvided) {
+            if (!class_exists(GuzzleHTTPClient::class)) {
+                throw new \RuntimeException(
+                    'No HTTP client implementation found. The config-based factory requires a PSR-7/PSR-18 implementation: '
+                    . 'install guzzlehttp/guzzle, see composer suggest, or pass a PSR-18 client and PSR-17 factories explicitly.'
+                );
+            }
+
+            $httpClient ??= new GuzzleHTTPClient();
+            $requestFactory ??= new HttpFactory();
+            $streamFactory ??= new HttpFactory();
+            $uriFactory ??= new HttpFactory();
+        }
+
+        $this->http = new HTTPClient(
+            $httpClient,
+            sprintf('%s/api-ext/', $this->config['base_uri']),
+            [
                 'Accept' => 'application/json',
                 'Content-Type' => 'application/json',
                 'Authorization' => sprintf('Bearer %s', $this->config['api_key'])
-            ]
-        ]);
+            ],
+            $requestFactory,
+            $streamFactory,
+            $uriFactory
+        );
         $this->badRequestHandler = new BadRequestHandler();
     }
 

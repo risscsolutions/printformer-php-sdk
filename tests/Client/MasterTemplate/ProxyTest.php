@@ -9,7 +9,7 @@
 
 namespace Rissc\Printformer\Tests\Client\MasterTemplate;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Client\BadRequestHandler;
 use Rissc\Printformer\Client\MasterTemplate\Proxy;
 use Rissc\Printformer\Client\MasterTemplate\MasterTemplateClient;

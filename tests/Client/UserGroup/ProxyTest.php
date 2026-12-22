@@ -9,7 +9,7 @@
 
 namespace Rissc\Printformer\Tests\Client\UserGroup;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Client\BadRequestHandler;
 use Rissc\Printformer\Client\UserGroup\Proxy;
 use Rissc\Printformer\Client\UserGroup\UserGroupClient;

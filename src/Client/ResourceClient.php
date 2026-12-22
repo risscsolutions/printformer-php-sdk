@@ -9,10 +9,9 @@
 
 namespace Rissc\Printformer\Client;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
-use GuzzleHttp\Utils;
 use Psr\Http\Message\ResponseInterface;
 use Rissc\Printformer\Util\UnwrapsResourceIdentifier;
+use Rissc\Printformer\Util\HTTPClient;
 
 /**
  * @template T of Resource
@@ -65,6 +64,6 @@ abstract class ResourceClient extends Client
      */
     protected static function resourceFromResponse(ResponseInterface $response): Resource
     {
-        return static::$resource::fromArray(Utils::jsonDecode($response->getBody()->getContents(), true)['data']);
+        return static::$resource::fromArray(json_decode($response->getBody()->getContents(), true, 512, JSON_THROW_ON_ERROR)['data']);
     }
 }

@@ -9,9 +9,11 @@
 
 namespace Rissc\Printformer\Tests\Client;
 
-use GuzzleHttp\Client as HTTPClient;
-use GuzzleHttp\Psr7\Uri;
+use GuzzleHttp\Client as GuzzleClient;
+use GuzzleHttp\Psr7\HttpFactory;
 use Nyholm\NSA;
+use PHPUnit\Framework\Attributes\DataProvider;
+use PHPUnit\Framework\Attributes\Depends;
 use PHPUnit\Framework\TestCase;
 use Rissc\Printformer\Client\ConcreteFactory;
 use Rissc\Printformer\Client\Declaration\Ingredient\Proxy as IngredientProxy;
@@ -39,25 +41,42 @@ class FactoryTest extends TestCase
             'identifier' => 'test api identifier',
             'api_key' => 'test api token'
         ]);
-        /** @var HTTPClient $http */
+        /** @var \Rissc\Printformer\Util\HTTPClient $http */
         $http = NSA::getProperty($factory, 'http');
-        /** @var array $config */
-        $config = NSA::getProperty($http, 'config');
-        /** @var Uri $baseUri */
-        $baseUri = $config['base_uri'];
 
-        static::assertEquals('https://printformer.test/api-ext/', (string)$baseUri);
+        static::assertInstanceOf(GuzzleClient::class, NSA::getProperty($http, 'client'));
+        static::assertEquals('https://printformer.test/api-ext/', NSA::getProperty($http, 'baseUri'));
         static::assertEquals([
             'Accept' => 'application/json',
             'Content-Type' => 'application/json',
             'Authorization' => 'Bearer test api token',
-            'User-Agent' => 'GuzzleHttp/7'
-        ], $config['headers']);
+        ], NSA::getProperty($http, 'defaultHeaders'));
 
         return $factory;
     }
 
-    public function methodToExpectedProvider(): \Generator
+    public function testConstructWithCustomDependencies(): void
+    {
+        $httpClient = new GuzzleClient();
+        $requestFactory = new HttpFactory();
+        $streamFactory = new HttpFactory();
+        $uriFactory = new HttpFactory();
+
+        $factory = new ConcreteFactory([
+            'base_uri' => 'https://printformer.test',
+            'identifier' => 'test api identifier',
+            'api_key' => 'test api token'
+        ], $httpClient, $requestFactory, $streamFactory, $uriFactory);
+        /** @var \Rissc\Printformer\Util\HTTPClient $http */
+        $http = NSA::getProperty($factory, 'http');
+
+        static::assertSame($httpClient, NSA::getProperty($http, 'client'));
+        static::assertSame($requestFactory, NSA::getProperty($http, 'requestFactory'));
+        static::assertSame($streamFactory, NSA::getProperty($http, 'streamFactory'));
+        static::assertSame($uriFactory, NSA::getProperty($http, 'uriFactory'));
+    }
+
+    public static function methodToExpectedProvider(): \Generator
     {
         yield 'User' => ['user', UserProxy::class];
         yield 'UserGroup' => ['userGroup', UserGroupProxy::class];
@@ -75,10 +94,8 @@ class FactoryTest extends TestCase
         yield 'Ingredient' => ['ingredient', IngredientProxy::class];
     }
 
-    /**
-     * @depends      testConstruct
-     * @dataProvider methodToExpectedProvider
-     */
+    #[Depends('testConstruct')]
+    #[DataProvider('methodToExpectedProvider')]
     public function testMake(string $method, string $expected, Factory $factory): void
     {
         static::assertInstanceOf($expected, $factory->$method());

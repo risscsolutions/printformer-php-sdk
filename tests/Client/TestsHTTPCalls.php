@@ -9,10 +9,12 @@
 
 namespace Rissc\Printformer\Tests\Client;
 
-use GuzzleHttp\Client as HTTPClient;
+use GuzzleHttp\Client as GuzzleClient;
 use GuzzleHttp\Handler\MockHandler;
 use GuzzleHttp\HandlerStack;
 use GuzzleHttp\Middleware;
+use GuzzleHttp\Psr7\HttpFactory;
+use Rissc\Printformer\Util\HTTPClient;
 
 trait TestsHTTPCalls
 {
@@ -22,14 +24,19 @@ trait TestsHTTPCalls
         $stack = HandlerStack::create(new MockHandler($responses));
         $stack->push($history);
 
-        return new HTTPClient([
-            'base_uri' => 'https://printformer.test/api-ext/',
-            'headers' => array_merge([
+        $factory = new HttpFactory();
+
+        return new HTTPClient(
+            new GuzzleClient(['handler' => $stack]),
+            'https://printformer.test/api-ext/',
+            array_merge([
                 'Accept' => 'application/json',
                 'Content-Type' => 'application/json',
                 'Authorization' => 'Bearer test-token'
             ], $headers),
-            'handler' => $stack
-        ]);
+            $factory,
+            $factory,
+            $factory
+        );
     }
 }

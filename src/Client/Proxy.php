@@ -9,7 +9,7 @@
 
 namespace Rissc\Printformer\Client;
 
-use GuzzleHttp\Exception\BadResponseException;
+use Rissc\Printformer\Exceptions\BadResponseException;
 use Rissc\Printformer\Exceptions\MaintenanceException;
 use Rissc\Printformer\Exceptions\NotFoundException;
 use Rissc\Printformer\Exceptions\TooManyRequestsException;

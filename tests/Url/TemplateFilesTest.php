@@ -16,6 +16,7 @@ use Lcobucci\JWT\Signer\Hmac\Sha256;
 use Lcobucci\JWT\Signer\Key\InMemory;
 use Lcobucci\JWT\Validation\Constraint\LooseValidAt;
 use Lcobucci\JWT\Validation\Constraint\SignedWith;
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Rissc\Printformer\Url\TemplateFiles;
 use Rissc\Printformer\Url\TokenBuilder;
@@ -38,7 +39,7 @@ class TemplateFilesTest extends TestCase
         $this->templateFiles = new TemplateFiles($config, new TokenBuilder($config));
     }
 
-    public function dataProvider(): \Generator
+    public static function dataProvider(): \Generator
     {
         yield 'variantExport' => ['variantExport', 'variant-export'];
         yield 'variantThumb' => ['variantThumb', 'variant-thumb'];
@@ -46,7 +47,7 @@ class TemplateFilesTest extends TestCase
         yield 'pagePreviewThumb' => ['pagePreviewThumb', 'page-preview-thumb'];
     }
 
-    /** @dataProvider dataProvider */
+    #[DataProvider('dataProvider')]
     public function testUrlCreation(string $method, string $pathSegment): void
     {
         $configuration = Configuration::forSymmetricSigner(

@@ -9,8 +9,8 @@
 
 namespace Rissc\Printformer\Client\Util;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
 use Rissc\Printformer\Client\File\File;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Util\UnwrapsResourceIdentifier;
 
 class Client extends \Rissc\Printformer\Client\Client implements UtilClient

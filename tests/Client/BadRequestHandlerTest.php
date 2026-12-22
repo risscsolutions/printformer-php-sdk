@@ -9,10 +9,10 @@
 
 namespace Rissc\Printformer\Tests\Client;
 
-use GuzzleHttp\Exception\BadResponseException;
 use GuzzleHttp\Psr7\Response;
 use PHPUnit\Framework\TestCase;
 use Rissc\Printformer\Client\BadRequestHandler;
+use Rissc\Printformer\Exceptions\BadResponseException;
 use Rissc\Printformer\Exceptions\FeatureNotEnabledException;
 use Rissc\Printformer\Exceptions\MaintenanceException;
 use Rissc\Printformer\Exceptions\NotFoundException;
@@ -50,18 +50,14 @@ class BadRequestHandlerTest extends TestCase
     public function testServerError(): void
     {
         static::expectException(BadResponseException::class);
-        try {
-            $container = [];
-            $this->createMockHTTPClient($container, [
-                new Response(500, [], json_encode([
-                    'message' => 'We fucked up',
-                    'success' => false
-                ]))
-            ])
-                ->get('');
-        } catch (BadResponseException $e) {
-            static::$badRequestHandler->responseToException($e);
-        }
+        $container = [];
+        $this->createMockHTTPClient($container, [
+            new Response(500, [], json_encode([
+                'message' => 'We fucked up',
+                'success' => false
+            ]))
+        ])
+            ->get('');
     }
 
     public function testMaintenance(): void
@@ -101,17 +97,13 @@ class BadRequestHandlerTest extends TestCase
     public function testOtherError(): void
     {
         static::expectException(BadResponseException::class);
-        try {
-            $container = [];
-            $this->createMockHTTPClient($container, [
-                new Response(418, [], json_encode([
-                    'message' => 'I am a Tea Pot',
-                    'success' => false
-                ]))
-            ])
-                ->get('');
-        } catch (BadResponseException $e) {
-            static::$badRequestHandler->responseToException($e);
-        }
+        $container = [];
+        $this->createMockHTTPClient($container, [
+            new Response(418, [], json_encode([
+                'message' => 'I am a Tea Pot',
+                'success' => false
+            ]))
+        ])
+            ->get('');
     }
 }

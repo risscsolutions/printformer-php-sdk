@@ -9,13 +9,13 @@
 
 namespace Rissc\Printformer\Url;
 
-use GuzzleHttp\Psr7\Uri;
+use Rissc\Printformer\Util\Uri;
 
 abstract class Auth extends Base
 {
     public function __toString(): string
     {
-        return (new Uri($this->config['base_uri']))
+        return (Uri::fromString($this->config['base_uri']))
             ->withPath('/auth')
             ->withQuery(self::buildQuery([
                 'jwt' => (string)$this->tokenBuilder,

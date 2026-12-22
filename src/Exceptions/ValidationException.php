@@ -24,7 +24,7 @@ class ValidationException extends \LogicException
     public function setErrors(array $errors): self
     {
         $this->errors = $errors;
-        $this->message = json_encode($errors, JSON_PRETTY_PRINT);
+        $this->message = json_encode($errors, JSON_PRETTY_PRINT | JSON_THROW_ON_ERROR);
 
         return $this;
     }

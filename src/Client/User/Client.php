@@ -12,7 +12,6 @@ namespace Rissc\Printformer\Client\User;
 use Rissc\Printformer\Client\DestroysResources;
 use Rissc\Printformer\Client\ResourceClient;
 use Rissc\Printformer\Exceptions\SuccessFalseException;
-use GuzzleHttp\Utils;
 
 /**
  * @internal
@@ -45,7 +44,7 @@ class Client extends ResourceClient implements UserClient
             $this->buildPath($targetUser, 'merge'),
             ['source_user_identifier' => static::unwrapResource($sourceUser)]
         );
-        $responseBody = Utils::jsonDecode($response->getBody()->getContents());
+        $responseBody = json_decode($response->getBody()->getContents(), false, 512, JSON_THROW_ON_ERROR);
         if (!($responseBody instanceof \stdClass) || $responseBody->success === false) {
             throw new SuccessFalseException();
         }

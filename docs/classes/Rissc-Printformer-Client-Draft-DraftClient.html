@@ -6,11 +6,14 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base href="../">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png"/>
     <link rel="icon" href="images/favicon.ico"/>
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png"/>
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/base.css">
             <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
         <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="css/template.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0/css/all.min.css" integrity="sha256-ybRkN9dBjhcS2qrW1z+hfCxq+1aBdwyQM5wlQoQVt/0=" crossorigin="anonymous" />
@@ -19,6 +22,7 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-highlight/prism-line-highlight.css">
                 <script src="https://cdn.jsdelivr.net/npm/fuse.js@3.4.6"></script>
         <script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
+        <script src="js/template.js"></script>
         <script src="js/search.js"></script>
         <script defer src="js/searchIndex.js"></script>
     </head>
@@ -52,8 +56,8 @@
 <label class="phpdocumentor-sidebar__menu-icon" for="sidebar-button">
     Menu
 </label>
-<aside class="phpdocumentor-column -four phpdocumentor-sidebar">
-                    <section class="phpdocumentor-sidebar__category">
+<aside class="phpdocumentor-column -three phpdocumentor-sidebar">
+                    <section class="phpdocumentor-sidebar__category -namespaces">
             <h2 class="phpdocumentor-sidebar__category-header">Namespaces</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="namespaces/rissc.html" class="">Rissc</a>
@@ -66,7 +70,7 @@
             </ul>
 
                         </section>
-                <section class="phpdocumentor-sidebar__category">
+                <section class="phpdocumentor-sidebar__category -packages">
             <h2 class="phpdocumentor-sidebar__category-header">Packages</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="packages/Rissc.html" class="">Rissc</a>
@@ -80,21 +84,22 @@
 
                         </section>
             
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -reports">
         <h2 class="phpdocumentor-sidebar__category-header">Reports</h2>
                 <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/deprecated.html">Deprecated</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/errors.html">Errors</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/markers.html">Markers</a></h3>
     </section>
 
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -indices">
         <h2 class="phpdocumentor-sidebar__category-header">Indices</h2>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="indices/files.html">Files</a></h3>
     </section>
 </aside>
 
-            <div class="phpdocumentor-column -eight phpdocumentor-content">
-                    <ul class="phpdocumentor-breadcrumbs">
+            <div class="phpdocumentor-column -nine phpdocumentor-content">
+                                <section>
+                                        <ul class="phpdocumentor-breadcrumbs">
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/rissc.html">Rissc</a></li>
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/rissc-printformer.html">Printformer</a></li>
             <li class="phpdocumentor-breadcrumb"><a href="namespaces/rissc-printformer-client.html">Client</a></li>
@@ -119,106 +124,124 @@
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">26</span>
+    <span class="phpdocumentor-element-found-in__line">27</span>
 
     </aside>
 
         
 
 
+
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#tags" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h5>
     <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">extends</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                                
-                                                 <section class="phpdocumentor-description"><p>ProvidesListing&lt;Draft&gt;</p>
-</section>
-
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">extends</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                                                        
                                     </dd>
                         </dl>
 
-
-
-
-
-
+    
+    
 <h3 id="toc">
     Table of Contents
-    <a href="#toc" class="headerlink"><i class="fas fa-link"></i></a>
+    <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#toc" class="headerlink"><i class="fas fa-link"></i></a>
+
 </h3>
 
+
+
+
+
+
+
+
+
+
+<h4 id="toc-methods">
+    Methods
+    <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#toc-methods" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
 <dl class="phpdocumentor-table-of-contents">
-                        <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_claim">claim()</a>
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_claim">claim()</a>
     <span>
                                 &nbsp;: array&lt;string, bool&gt;    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_create">create()</a>
+    <a class="" href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_create">create()</a>
     <span>
                                 &nbsp;: <a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>    </span>
 </dt>
 <dd>Creates a new Draft</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_destroy">destroy()</a>
+    <a class="" href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_deliver">deliver()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_destroy">destroy()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/Rissc-Printformer-Client-ProvidesListing.html#method_list">list()</a>
+    <a class="" href="classes/Rissc-Printformer-Client-ProvidesListing.html#method_list">list()</a>
     <span>
                                 &nbsp;: <a href="classes/Rissc-Printformer-Client-Paginator.html"><abbr title="\Rissc\Printformer\Client\Paginator">Paginator</abbr></a>&lt;string|int, <abbr title="\Rissc\Printformer\Client\T">T</abbr>&gt;    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_pageInfo">pageInfo()</a>
+    <a class="" href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_pageInfo">pageInfo()</a>
     <span>
                                 &nbsp;: <a href="classes/Rissc-Printformer-Client-Draft-PageInfo.html"><abbr title="\Rissc\Printformer\Client\Draft\PageInfo">PageInfo</abbr></a>    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_replicate">replicate()</a>
+    <a class="" href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_products">products()</a>
+    <span>
+                                &nbsp;: string    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_replicate">replicate()</a>
     <span>
                                 &nbsp;: <a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_requestIdmlPackage">requestIdmlPackage()</a>
+    <a class="" href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_requestIdmlPackage">requestIdmlPackage()</a>
     <span>
                                 &nbsp;: bool    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_show">show()</a>
+    <a class="" href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_show">show()</a>
     <span>
                                 &nbsp;: <a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>    </span>
 </dt>
-<dd></dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_update">update()</a>
+    <a class="" href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_update">update()</a>
     <span>
                                 &nbsp;: <a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>    </span>
 </dt>
-<dd></dd>
 
-        </dl>
+    </dl>
 
 
+
+
+        
 
         
 
@@ -226,6 +249,7 @@
         <h3 class="phpdocumentor-elements__header" id="methods">
             Methods
             <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#methods" class="headerlink"><i class="fas fa-link"></i></a>
+
         </h3>
                     <article
         class="phpdocumentor-element
@@ -236,239 +260,7 @@
     <h4 class="phpdocumentor-element__name" id="method_claim">
         claim()
         <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_claim" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">91</span>
 
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">claim</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-User-User.html"><abbr title="\Rissc\Printformer\Client\User\User">User</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$user</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, string|\Rissc\Printformer\Client\Draft\Draft&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$drafts</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$dryRun</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string, bool&gt;</span></code>
-
-    
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$user</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-User-User.html"><abbr title="\Rissc\Printformer\Client\User\User">User</abbr></a></span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$drafts</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, string|\Rissc\Printformer\Client\Draft\Draft&gt;</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$dryRun</span>
-                : <span class="phpdocumentor-signature__argument__return-type">bool</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">false</span>            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
-            </dd>
-            </dl>
-
-    
-
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">array&lt;string, bool&gt;</span>
-            &mdash;
-        
-    
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -public
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_create">
-        create()
-        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_create" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">59</span>
-
-    </aside>
-
-        <p class="phpdocumentor-summary">Creates a new Draft</p>
-
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">create</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$data</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span></code>
-
-    
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$data</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
-            </dd>
-            </dl>
-
-    
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
-        Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
-    </h5>
-    <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/Rissc-Printformer-Exceptions-MaintenanceException.html"><abbr title="\Rissc\Printformer\Exceptions\MaintenanceException">MaintenanceException</abbr></a>|<a href="classes/Rissc-Printformer-Exceptions-TooManyRequestsException.html"><abbr title="\Rissc\Printformer\Exceptions\TooManyRequestsException">TooManyRequestsException</abbr></a>|<a href="classes/Rissc-Printformer-Exceptions-NotFoundException.html"><abbr title="\Rissc\Printformer\Exceptions\NotFoundException">NotFoundException</abbr></a>|<a href="classes/Rissc-Printformer-Exceptions-ValidationException.html"><abbr title="\Rissc\Printformer\Exceptions\ValidationException">ValidationException</abbr></a></span>
-                                                            
-                                             
-                                    </dd>
-                        </dl>
-
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
-            &mdash;
-        
-    
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -public
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_destroy">
-        destroy()
-        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_destroy" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">73</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">destroy</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
-
-        <section class="phpdocumentor-description"></section>
-
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$draft</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
-            </dd>
-            </dl>
-
-    
-
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">bool</span>
-            &mdash;
-        
-    
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -public
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_list">
-        list()
-        <a href="classes/Rissc-Printformer-Client-ProvidesListing.html#method_list" class="headerlink"><i class="fas fa-link"></i></a>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Client/ProvidesListing.php"><a href="files/src-client-provideslisting.html"><abbr title="src/Client/ProvidesListing.php">ProvidesListing.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">28</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">list</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$page</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$perPage</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">25</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Paginator.html"><abbr title="\Rissc\Printformer\Client\Paginator">Paginator</abbr></a>&lt;string|int, <abbr title="\Rissc\Printformer\Client\T">T</abbr>&gt;</span></code>
-
-    
-        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
-    <dl class="phpdocumentor-argument-list">
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$page</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"><p>starts at 1</p>
-</section>
-
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$perPage</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">25</span>            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-            </dl>
-
-    
-    <h5 class="phpdocumentor-tag-list__heading" id="tags">
-        Tags
-        <a href="#tags" class="headerlink"><i class="fas fa-link"></i></a>
-    </h5>
-    <dl class="phpdocumentor-tag-list">
-                                    <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/Rissc-Printformer-Exceptions-MaintenanceException.html"><abbr title="\Rissc\Printformer\Exceptions\MaintenanceException">MaintenanceException</abbr></a></span>
-                                                            
-                                             
-                                    </dd>
-                            <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/Rissc-Printformer-Exceptions-TooManyRequestsException.html"><abbr title="\Rissc\Printformer\Exceptions\TooManyRequestsException">TooManyRequestsException</abbr></a></span>
-                                                            
-                                             
-                                    </dd>
-                        </dl>
-
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Paginator.html"><abbr title="\Rissc\Printformer\Client\Paginator">Paginator</abbr></a>&lt;string|int, <abbr title="\Rissc\Printformer\Client\T">T</abbr>&gt;</span>
-            &mdash;
-        
-    
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -public
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_pageInfo">
-        pageInfo()
-        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_pageInfo" class="headerlink"><i class="fas fa-link"></i></a>
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
@@ -480,53 +272,46 @@
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">pageInfo</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$usage</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">int|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$row</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$unit</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-PageInfo.html"><abbr title="\Rissc\Printformer\Client\Draft\PageInfo">PageInfo</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">claim</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string|<a href="classes/Rissc-Printformer-Client-User-User.html"><abbr title="\Rissc\Printformer\Client\User\User">User</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$user</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">array&lt;string|int, string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$drafts</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$dryRun</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string, bool&gt;</span></code>
 
-        <section class="phpdocumentor-description"></section>
-
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$draft</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+                <span class="phpdocumentor-argument-list__argument__name">$user</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string|<a href="classes/Rissc-Printformer-Client-User-User.html"><abbr title="\Rissc\Printformer\Client\User\User">User</abbr></a></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
+                
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$usage</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$drafts</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&gt;</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
+                
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$row</span>
-                : <span class="phpdocumentor-signature__argument__return-type">int|null</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
+                <span class="phpdocumentor-argument-list__argument__name">$dryRun</span>
+                : <span class="phpdocumentor-argument-list__argument__type">bool</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">false</span>            </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$unit</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string|null</span>
-                 = <span class="phpdocumentor-signature__argument__default-value">null</span>            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
+                
             </dd>
             </dl>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-PageInfo.html"><abbr title="\Rissc\Printformer\Client\Draft\PageInfo">PageInfo</abbr></a></span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string, bool&gt;</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -534,50 +319,62 @@
             -public
                                                         "
 >
-    <h4 class="phpdocumentor-element__name" id="method_replicate">
-        replicate()
-        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_replicate" class="headerlink"><i class="fas fa-link"></i></a>
+    <h4 class="phpdocumentor-element__name" id="method_create">
+        create()
+        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_create" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">85</span>
+    <span class="phpdocumentor-element-found-in__line">61</span>
 
     </aside>
 
-    
+        <p class="phpdocumentor-summary">Creates a new Draft</p>
+
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">replicate</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$data</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">create</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><abbr title="array{intent: string, templateIdentifier: string|\Rissc\Printformer\Client\MasterTemplate\MasterTemplate, user_identifier: string|\Rissc\Printformer\Client\User\User, userGroupIdentifier?: string|\Rissc\Printformer\Client\UserGroup\UserGroup, apiDefaultValues?: array<string,mixed>, customAttributes?: array<string,scalar>, pagePlanner?: bool, feedIdentifier?: string|\Rissc\Printformer\Client\Feed\Feed, declarationIdentifier?: string|\Rissc\Printformer\Client\Declaration\Declaration, availableVariants?: (string|int)[], availableVariantVersions?: string[], variant?: int, version?: int, remoteAcl?: bool, locked?: bool, disablePreflight?: bool, pageFillColor?: string, spineWidth?: float, unit?: string, theme?: string, pageDimensions?: array{width: float, height: float}[], bleedAdditions?: array{left: float, right: float, top: float, right: float}, defaultGroupTemplate?: string|\Rissc\Printformer\Client\MasterTemplate\GroupMember|\Rissc\Printformer\Client\MasterTemplate\MasterTemplate, containerContentPreFilling?: array{containerIdentifier: string, catalogTemplateIdentifier: string, pageNumber: int}[], availableCatalogTemplates?: string[]}">MasterTemplate, containerContentPreFilling?: array{containerIdentifier: string, catalogTemplateIdentifier: string, pageNumber: int}[], availableCatalogTemplates?: string[]}</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$data</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$draft</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+                <span class="phpdocumentor-argument-list__argument__name">$data</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><abbr title="array{intent: string, templateIdentifier: string|\Rissc\Printformer\Client\MasterTemplate\MasterTemplate, user_identifier: string|\Rissc\Printformer\Client\User\User, userGroupIdentifier?: string|\Rissc\Printformer\Client\UserGroup\UserGroup, apiDefaultValues?: array<string,mixed>, customAttributes?: array<string,scalar>, pagePlanner?: bool, feedIdentifier?: string|\Rissc\Printformer\Client\Feed\Feed, declarationIdentifier?: string|\Rissc\Printformer\Client\Declaration\Declaration, availableVariants?: (string|int)[], availableVariantVersions?: string[], variant?: int, version?: int, remoteAcl?: bool, locked?: bool, disablePreflight?: bool, pageFillColor?: string, spineWidth?: float, unit?: string, theme?: string, pageDimensions?: array{width: float, height: float}[], bleedAdditions?: array{left: float, right: float, top: float, right: float}, defaultGroupTemplate?: string|\Rissc\Printformer\Client\MasterTemplate\GroupMember|\Rissc\Printformer\Client\MasterTemplate\MasterTemplate, containerContentPreFilling?: array{containerIdentifier: string, catalogTemplateIdentifier: string, pageNumber: int}[], availableCatalogTemplates?: string[]}">MasterTemplate, containerContentPreFilling?: array{containerIdentifier: string, catalogTemplateIdentifier: string, pageNumber: int}[], availableCatalogTemplates?: string[]}</abbr></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$data</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
+                
             </dd>
             </dl>
 
     
+    <h5 class="phpdocumentor-tag-list__heading" id="method_create_tags">
+        Tags
+        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_create_tags" class="headerlink"><i class="fas fa-link"></i></a>
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
-            &mdash;
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Rissc-Printformer-Exceptions-MaintenanceException.html"><abbr title="\Rissc\Printformer\Exceptions\MaintenanceException">MaintenanceException</abbr></a>|<a href="classes/Rissc-Printformer-Exceptions-TooManyRequestsException.html"><abbr title="\Rissc\Printformer\Exceptions\TooManyRequestsException">TooManyRequestsException</abbr></a>|<a href="classes/Rissc-Printformer-Exceptions-NotFoundException.html"><abbr title="\Rissc\Printformer\Exceptions\NotFoundException">NotFoundException</abbr></a>|<a href="classes/Rissc-Printformer-Exceptions-ValidationException.html"><abbr title="\Rissc\Printformer\Exceptions\ValidationException">ValidationException</abbr></a></span>
+                                                                                    
+                                    </dd>
+                        </dl>
+
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -585,9 +382,10 @@
             -public
                                                         "
 >
-    <h4 class="phpdocumentor-element__name" id="method_requestIdmlPackage">
-        requestIdmlPackage()
-        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_requestIdmlPackage" class="headerlink"><i class="fas fa-link"></i></a>
+    <h4 class="phpdocumentor-element__name" id="method_deliver">
+        deliver()
+        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_deliver" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
@@ -599,37 +397,387 @@
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">requestIdmlPackage</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$callbackURL</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+                    <span class="phpdocumentor-signature__name">deliver</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
-        <section class="phpdocumentor-description"></section>
-
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$draft</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+                <span class="phpdocumentor-argument-list__argument__name">$draft</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$callbackURL</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string</span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
+                
             </dd>
             </dl>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type">bool</span>
-            &mdash;
         
     
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_destroy">
+        destroy()
+        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_destroy" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">75</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">destroy</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$draft</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_list">
+        list()
+        <a href="classes/Rissc-Printformer-Client-ProvidesListing.html#method_list" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Client/ProvidesListing.php"><a href="files/src-client-provideslisting.html"><abbr title="src/Client/ProvidesListing.php">ProvidesListing.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">28</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">list</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$page</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$perPage</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">25</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Paginator.html"><abbr title="\Rissc\Printformer\Client\Paginator">Paginator</abbr></a>&lt;string|int, <abbr title="\Rissc\Printformer\Client\T">T</abbr>&gt;</span></code>
+
+    <div class="phpdocumentor-label-line">
+            <div class="phpdocumentor-label phpdocumentor-label--success"><span>API</span><span>Yes</span></div>
+
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$page</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>starts at 1</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$perPage</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">25</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_list_tags">
+        Tags
+        <a href="classes/Rissc-Printformer-Client-ProvidesListing.html#method_list_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Rissc-Printformer-Exceptions-MaintenanceException.html"><abbr title="\Rissc\Printformer\Exceptions\MaintenanceException">MaintenanceException</abbr></a></span>
+                                                                                    
+                                    </dd>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Rissc-Printformer-Exceptions-TooManyRequestsException.html"><abbr title="\Rissc\Printformer\Exceptions\TooManyRequestsException">TooManyRequestsException</abbr></a></span>
+                                                                                    
+                                    </dd>
+                        </dl>
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Paginator.html"><abbr title="\Rissc\Printformer\Client\Paginator">Paginator</abbr></a>&lt;string|int, <abbr title="\Rissc\Printformer\Client\T">T</abbr>&gt;</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_pageInfo">
+        pageInfo()
+        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_pageInfo" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">97</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">pageInfo</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$usage</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">int|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$row</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$unit</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-PageInfo.html"><abbr title="\Rissc\Printformer\Client\Draft\PageInfo">PageInfo</abbr></a></span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$draft</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$usage</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$row</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int|null</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">null</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$unit</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string|null</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">null</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-PageInfo.html"><abbr title="\Rissc\Printformer\Client\Draft\PageInfo">PageInfo</abbr></a></span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_products">
+        products()
+        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_products" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">99</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">products</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$contentType</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">'application/json'</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$draft</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$contentType</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">'application/json'</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_replicate">
+        replicate()
+        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_replicate" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">87</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">replicate</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">array{pagePlanner?: array{projectCode: string, projectName: string}, apiDefaultValues?: array<string,mixed>, customAttributes?: array<string,scalar>, draftParameter?: array<string,scalar>}&nbsp;</span><span class="phpdocumentor-signature__argument__name">$data</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$draft</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$data</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array{pagePlanner?: array{projectCode: string, projectName: string}, apiDefaultValues?: array<string,mixed>, customAttributes?: array<string,scalar>, draftParameter?: array<string,scalar>}</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_requestIdmlPackage">
+        requestIdmlPackage()
+        <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_requestIdmlPackage" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">101</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">requestIdmlPackage</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$callbackURL</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$draft</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$callbackURL</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -640,40 +788,44 @@
     <h4 class="phpdocumentor-element__name" id="method_show">
         show()
         <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_show" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">61</span>
+    <span class="phpdocumentor-element-found-in__line">63</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">show</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">show</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span></code>
 
-        <section class="phpdocumentor-description"></section>
-
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$draft</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+                <span class="phpdocumentor-argument-list__argument__name">$draft</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
+                
             </dd>
             </dl>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+            </section>
+
 </article>
                     <article
         class="phpdocumentor-element
@@ -684,114 +836,93 @@
     <h4 class="phpdocumentor-element__name" id="method_update">
         update()
         <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_update" class="headerlink"><i class="fas fa-link"></i></a>
+
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Client/Draft/DraftClient.php"><a href="files/src-client-draft-draftclient.html"><abbr title="src/Client/Draft/DraftClient.php">DraftClient.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">71</span>
+    <span class="phpdocumentor-element-found-in__line">73</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">update</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$data</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">update</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$draft</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">array{variant?: int, version?: int, apiDefaultValues?: array<string,mixed>, customAttributes?: array<string,scalar>, availableCatalogTemplates?: string[]}&nbsp;</span><span class="phpdocumentor-signature__argument__name">$data</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span></code>
 
+    <div class="phpdocumentor-label-line">
+        </div>
+    
     
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$draft</span>
-                : <span class="phpdocumentor-signature__argument__return-type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+                <span class="phpdocumentor-argument-list__argument__name">$draft</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string|<a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
+                
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-signature__argument__name">$data</span>
-                : <span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;</span>
+                <span class="phpdocumentor-argument-list__argument__name">$data</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array{variant?: int, version?: int, apiDefaultValues?: array<string,mixed>, customAttributes?: array<string,scalar>, availableCatalogTemplates?: string[]}</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                    <section class="phpdocumentor-description"></section>
-
+                
             </dd>
             </dl>
 
     
 
-        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-    <span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
-            &mdash;
         
     
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></span>
+            </section>
+
 </article>
             </section>
 
         
-    <script type="text/javascript">
-        function loadExternalCodeSnippets(line) {
-            Array.prototype.slice.call(document.querySelectorAll('pre[data-src]')).forEach((pre) => {
-                var src = pre.getAttribute('data-src').replace( /\\/g, '/');
-                var extension = (src.match(/\.(\w+)$/) || [, ''])[1];
-                var language = 'php';
-
-                var code = document.createElement('code');
-                code.className = 'language-' + language;
-
-                pre.textContent = '';
-
-                pre.setAttribute('data-line', line)
-                code.textContent = 'Loading…';
-
-                pre.appendChild(code);
-
-                var xhr = new XMLHttpRequest();
-
-                xhr.open('GET', src, true);
-
-                xhr.onreadystatechange = function () {
-                    if (xhr.readyState == 4) {
-
-                        if (xhr.status < 400 && xhr.responseText) {
-                            code.textContent = xhr.responseText;
-
-                            Prism.highlightElement(code);
-                        }
-                        else if (xhr.status >= 400) {
-                            code.textContent = '✖ Error ' + xhr.status + ' while fetching file: ' + xhr.statusText;
-                        }
-                        else {
-                            code.textContent = '✖ Error: File does not exist, is empty or trying to view from localhost';
-                        }
-                    }
-                };
-
-                xhr.send(null);
-            });
-        }
-
-        var modals = document.querySelectorAll("[data-modal]");
-
-        modals.forEach(function (trigger) {
-            trigger.addEventListener("click", function (event) {
-                //event.preventDefault();
-                const modal = document.getElementById(trigger.dataset.modal);
-                modal.classList.add("phpdocumentor-modal__open");
-                loadExternalCodeSnippets(trigger.dataset.line)
-                const exits = modal.querySelectorAll("[data-exit-button]");
-                exits.forEach(function (exit) {
-                    exit.addEventListener("click", function (event) {
-                        event.preventDefault();
-                        modal.classList.remove("phpdocumentor-modal__open");
-                    });
-                });
-            });
-        });
-    </script>
-
     </article>
-                <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
+                                </section>
+                <section class="phpdocumentor-on-this-page__sidebar">
+                                
+    <section class="phpdocumentor-on-this-page__content">
+        <strong class="phpdocumentor-on-this-page__title">On this page</strong>
+
+        <ul class="phpdocumentor-list -clean">
+            <li class="phpdocumentor-on-this-page-section__title">Table Of Contents</li>
+            <li>
+                <ul class="phpdocumentor-list -clean">
+                                                                                <li><a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#toc-methods">Methods</a></li>
+                                    </ul>
+            </li>
+            
+                            <li class="phpdocumentor-on-this-page-section__title">Methods</li>
+                <li>
+                    <ul class="phpdocumentor-list -clean">
+                                                    <li class=""><a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_claim">claim()</a></li>
+                                                    <li class=""><a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_create">create()</a></li>
+                                                    <li class=""><a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_deliver">deliver()</a></li>
+                                                    <li class=""><a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_destroy">destroy()</a></li>
+                                                    <li class=""><a href="classes/Rissc-Printformer-Client-ProvidesListing.html#method_list">list()</a></li>
+                                                    <li class=""><a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_pageInfo">pageInfo()</a></li>
+                                                    <li class=""><a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_products">products()</a></li>
+                                                    <li class=""><a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_replicate">replicate()</a></li>
+                                                    <li class=""><a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_requestIdmlPackage">requestIdmlPackage()</a></li>
+                                                    <li class=""><a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_show">show()</a></li>
+                                                    <li class=""><a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#method_update">update()</a></li>
+                                            </ul>
+                </li>
+            
+                    </ul>
+    </section>
+
+                </section>
+                            </div>
+            <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
     <section class="phpdocumentor-search-results__dialog">
         <header class="phpdocumentor-search-results__header">
             <h2 class="phpdocumentor-search-results__title">Search results</h2>
@@ -802,7 +933,6 @@
         </section>
     </section>
 </section>
-            </div>
         </div>
         <a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
 

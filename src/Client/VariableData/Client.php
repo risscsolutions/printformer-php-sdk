@@ -9,9 +9,8 @@
 
 namespace Rissc\Printformer\Client\VariableData;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
-use GuzzleHttp\Utils;
 use Rissc\Printformer\Client\Client as Base;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Client\Draft\Draft;
 use Rissc\Printformer\Client\File\File;
 use Rissc\Printformer\Client\PaginationMeta;
@@ -39,7 +38,7 @@ class Client extends Base implements VariableDataClient
         $offset = $perPage * ($page - 1);
 
         $response = $this->get($this->path . '?' . self::buildQuery(compact('limit', 'offset')));
-        $responseBody = Utils::jsonDecode($response->getBody()->getContents(), true);
+        $responseBody = json_decode($response->getBody()->getContents(), true, 512, JSON_THROW_ON_ERROR);
         $meta = $responseBody['_meta'];
         $amountOfRows = $meta['amountOfRows'];
 
@@ -54,18 +53,16 @@ class Client extends Base implements VariableDataClient
     {
         if ($file instanceof \SplFileInfo) {
             return self::assertEmptyResponse(
-                $this->http->request('POST', $this->path, [
-                    'multipart' => [
-                        [
-                            'name' => 'file',
-                            'contents' => file_get_contents($file->getRealPath()),
-                            'filename' => $file->getFilename()
-                        ],
-                        [
-                            'name' => 'columnMapping',
-                            'contents' => json_encode($columnMapping)
-                        ]
+                $this->http->postMultipart($this->path, [
+                    [
+                        'name' => 'file',
+                        'contents' => fopen($file->getRealPath(), 'rb'),
+                        'filename' => $file->getFilename()
                     ],
+                    [
+                        'name' => 'columnMapping',
+                        'contents' => json_encode($columnMapping, JSON_THROW_ON_ERROR)
+                    ]
                 ]));
         }
 

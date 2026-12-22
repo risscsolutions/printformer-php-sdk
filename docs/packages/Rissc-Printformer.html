@@ -6,11 +6,14 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base href="../">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png"/>
     <link rel="icon" href="images/favicon.ico"/>
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png"/>
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/base.css">
             <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
         <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="css/template.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0/css/all.min.css" integrity="sha256-ybRkN9dBjhcS2qrW1z+hfCxq+1aBdwyQM5wlQoQVt/0=" crossorigin="anonymous" />
@@ -19,6 +22,7 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-highlight/prism-line-highlight.css">
                 <script src="https://cdn.jsdelivr.net/npm/fuse.js@3.4.6"></script>
         <script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
+        <script src="js/template.js"></script>
         <script src="js/search.js"></script>
         <script defer src="js/searchIndex.js"></script>
     </head>
@@ -52,8 +56,8 @@
 <label class="phpdocumentor-sidebar__menu-icon" for="sidebar-button">
     Menu
 </label>
-<aside class="phpdocumentor-column -four phpdocumentor-sidebar">
-                    <section class="phpdocumentor-sidebar__category">
+<aside class="phpdocumentor-column -three phpdocumentor-sidebar">
+                    <section class="phpdocumentor-sidebar__category -namespaces">
             <h2 class="phpdocumentor-sidebar__category-header">Namespaces</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="namespaces/rissc.html" class="">Rissc</a>
@@ -66,7 +70,7 @@
             </ul>
 
                         </section>
-                <section class="phpdocumentor-sidebar__category">
+                <section class="phpdocumentor-sidebar__category -packages">
             <h2 class="phpdocumentor-sidebar__category-header">Packages</h2>
                                     <h4 class="phpdocumentor-sidebar__root-namespace">
     <a href="packages/Rissc.html" class="">Rissc</a>
@@ -80,21 +84,22 @@
 
                         </section>
             
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -reports">
         <h2 class="phpdocumentor-sidebar__category-header">Reports</h2>
                 <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/deprecated.html">Deprecated</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/errors.html">Errors</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/markers.html">Markers</a></h3>
     </section>
 
-    <section class="phpdocumentor-sidebar__category">
+    <section class="phpdocumentor-sidebar__category -indices">
         <h2 class="phpdocumentor-sidebar__category-header">Indices</h2>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="indices/files.html">Files</a></h3>
     </section>
 </aside>
 
-            <div class="phpdocumentor-column -eight phpdocumentor-content">
-                    <ul class="phpdocumentor-breadcrumbs">
+            <div class="phpdocumentor-column -nine phpdocumentor-content">
+                                <section>
+                                        <ul class="phpdocumentor-breadcrumbs">
             <li class="phpdocumentor-breadcrumb"><a href="packages/Rissc.html">Rissc</a></li>
     </ul>
 
@@ -102,181 +107,72 @@
         <h2 class="phpdocumentor-content__title">Printformer</h2>
 
         
+<h3 id="toc">
+    Table of Contents
+    <a href="packages/Rissc-Printformer.html#toc" class="headerlink"><i class="fas fa-link"></i></a>
 
-<h3 id="interfaces_class_traits">
-    Interfaces, Classes, Traits and Enums
-    <a href="#interfaces_class_traits" class="headerlink"><i class="fas fa-link"></i></a>
 </h3>
 
-<dl class="phpdocumentor-table-of-contents">
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Builder-Factory.html"><abbr title="\Rissc\Printformer\Builder\Factory">Factory</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html"><abbr title="\Rissc\Printformer\Client\Draft\DraftClient">DraftClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Factory.html"><abbr title="\Rissc\Printformer\Client\Factory">Factory</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Feed-FeedClient.html"><abbr title="\Rissc\Printformer\Client\Feed\FeedClient">FeedClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-File-FileClient.html"><abbr title="\Rissc\Printformer\Client\File\FileClient">FileClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-MasterTemplate-MasterTemplateClient.html"><abbr title="\Rissc\Printformer\Client\MasterTemplate\MasterTemplateClient">MasterTemplateClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Processing-ProcessingClient.html"><abbr title="\Rissc\Printformer\Client\Processing\ProcessingClient">ProcessingClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-ProvidesListing.html"><abbr title="\Rissc\Printformer\Client\ProvidesListing">ProvidesListing</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Review-ReviewClient.html"><abbr title="\Rissc\Printformer\Client\Review\ReviewClient">ReviewClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Tenant-TenantClient.html"><abbr title="\Rissc\Printformer\Client\Tenant\TenantClient">TenantClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-User-UserClient.html"><abbr title="\Rissc\Printformer\Client\User\UserClient">UserClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-UserGroup-UserGroupClient.html"><abbr title="\Rissc\Printformer\Client\UserGroup\UserGroupClient">UserGroupClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-VariableData-VariableDataClient.html"><abbr title="\Rissc\Printformer\Client\VariableData\VariableDataClient">VariableDataClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Workflow-WorkflowClient.html"><abbr title="\Rissc\Printformer\Client\Workflow\WorkflowClient">WorkflowClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Derivative-DerivativeClient.html"><abbr title="\Rissc\Printformer\Client\Derivative\DerivativeClient">DerivativeClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Resource.html"><abbr title="\Rissc\Printformer\Client\Resource">Resource</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Variant-VariantClient.html"><abbr title="\Rissc\Printformer\Client\Variant\VariantClient">VariantClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Theme-ThemeClient.html"><abbr title="\Rissc\Printformer\Client\Theme\ThemeClient">ThemeClient</abbr></a></dt>
-        <dd></dd>
-    
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Acl-Action.html"><abbr title="\Rissc\Printformer\Acl\Action">Action</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Acl-Handler.html"><abbr title="\Rissc\Printformer\Acl\Handler">Handler</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Builder-DraftBuilder.html"><abbr title="\Rissc\Printformer\Builder\DraftBuilder">DraftBuilder</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-BadRequestHandler.html"><abbr title="\Rissc\Printformer\Client\BadRequestHandler">BadRequestHandler</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Client.html"><abbr title="\Rissc\Printformer\Client\Client">Client</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-ConcreteFactory.html"><abbr title="\Rissc\Printformer\Client\ConcreteFactory">ConcreteFactory</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Draft-PageInfo.html"><abbr title="\Rissc\Printformer\Client\Draft\PageInfo">PageInfo</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Draft-ValidationResult.html"><abbr title="\Rissc\Printformer\Client\Draft\ValidationResult">ValidationResult</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Feed-Feed.html"><abbr title="\Rissc\Printformer\Client\Feed\Feed">Feed</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-File-File.html"><abbr title="\Rissc\Printformer\Client\File\File">File</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-MasterTemplate-MasterTemplate.html"><abbr title="\Rissc\Printformer\Client\MasterTemplate\MasterTemplate">MasterTemplate</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-PaginationMeta.html"><abbr title="\Rissc\Printformer\Client\PaginationMeta">PaginationMeta</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Paginator.html"><abbr title="\Rissc\Printformer\Client\Paginator">Paginator</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Processing-Processing.html"><abbr title="\Rissc\Printformer\Client\Processing\Processing">Processing</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Proxy.html"><abbr title="\Rissc\Printformer\Client\Proxy">Proxy</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Review-Review.html"><abbr title="\Rissc\Printformer\Client\Review\Review">Review</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Tenant-Tenant.html"><abbr title="\Rissc\Printformer\Client\Tenant\Tenant">Tenant</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-User-User.html"><abbr title="\Rissc\Printformer\Client\User\User">User</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-UserGroup-UserGroup.html"><abbr title="\Rissc\Printformer\Client\UserGroup\UserGroup">UserGroup</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Workflow-Workflow.html"><abbr title="\Rissc\Printformer\Client\Workflow\Workflow">Workflow</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Exceptions-FeatureNotEnabledException.html"><abbr title="\Rissc\Printformer\Exceptions\FeatureNotEnabledException">FeatureNotEnabledException</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Exceptions-MaintenanceException.html"><abbr title="\Rissc\Printformer\Exceptions\MaintenanceException">MaintenanceException</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Exceptions-NotFoundException.html"><abbr title="\Rissc\Printformer\Exceptions\NotFoundException">NotFoundException</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Exceptions-SuccessFalseException.html"><abbr title="\Rissc\Printformer\Exceptions\SuccessFalseException">SuccessFalseException</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Exceptions-TooManyRequestsException.html"><abbr title="\Rissc\Printformer\Exceptions\TooManyRequestsException">TooManyRequestsException</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Exceptions-ValidationException.html"><abbr title="\Rissc\Printformer\Exceptions\ValidationException">ValidationException</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Printformer.html"><abbr title="\Rissc\Printformer\Printformer">Printformer</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-Auth.html"><abbr title="\Rissc\Printformer\Url\Auth">Auth</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-Base.html"><abbr title="\Rissc\Printformer\Url\Base">Base</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-DraftFiles.html"><abbr title="\Rissc\Printformer\Url\DraftFiles">DraftFiles</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-Editor.html"><abbr title="\Rissc\Printformer\Url\Editor">Editor</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-GeneratorFactory.html"><abbr title="\Rissc\Printformer\Url\GeneratorFactory">GeneratorFactory</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-Review.html"><abbr title="\Rissc\Printformer\Url\Review">Review</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-TemplateFiles.html"><abbr title="\Rissc\Printformer\Url\TemplateFiles">TemplateFiles</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-TokenBuilder.html"><abbr title="\Rissc\Printformer\Url\TokenBuilder">TokenBuilder</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Derivative-Derivative.html"><abbr title="\Rissc\Printformer\Client\Derivative\Derivative">Derivative</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Derivative-DerivativeType.html"><abbr title="\Rissc\Printformer\Client\Derivative\DerivativeType">DerivativeType</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-MasterTemplate-AvailTemplate.html"><abbr title="\Rissc\Printformer\Client\MasterTemplate\AvailTemplate">AvailTemplate</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-MasterTemplate-GroupMember.html"><abbr title="\Rissc\Printformer\Client\MasterTemplate\GroupMember">GroupMember</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-ResourceClient.html"><abbr title="\Rissc\Printformer\Client\ResourceClient">ResourceClient</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Workflow-WorkflowSubject.html"><abbr title="\Rissc\Printformer\Client\Workflow\WorkflowSubject">WorkflowSubject</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Builder-FeedBuilder.html"><abbr title="\Rissc\Printformer\Builder\FeedBuilder">FeedBuilder</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Feed-Config.html"><abbr title="\Rissc\Printformer\Client\Feed\Config">Config</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Feed-Connection.html"><abbr title="\Rissc\Printformer\Client\Feed\Connection">Connection</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Feed-Polling.html"><abbr title="\Rissc\Printformer\Client\Feed\Polling">Polling</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Variant-Color.html"><abbr title="\Rissc\Printformer\Client\Variant\Color">Color</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Variant-Image.html"><abbr title="\Rissc\Printformer\Client\Variant\Image">Image</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Variant-Thumbnail.html"><abbr title="\Rissc\Printformer\Client\Variant\Thumbnail">Thumbnail</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Variant-Variant.html"><abbr title="\Rissc\Printformer\Client\Variant\Variant">Variant</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Processing-DraftState.html"><abbr title="\Rissc\Printformer\Client\Processing\DraftState">DraftState</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Theme-Client.html"><abbr title="\Rissc\Printformer\Client\Theme\Client">Client</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Theme-Theme.html"><abbr title="\Rissc\Printformer\Client\Theme\Theme">Theme</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-DerivativeFiles.html"><abbr title="\Rissc\Printformer\Url\DerivativeFiles">DerivativeFiles</abbr></a></dt>
-        <dd></dd>
-    
-            <dt class="phpdocumentor-table-of-contents__entry -trait"><a href="classes/Rissc-Printformer-Client-DestroysResources.html"><abbr title="\Rissc\Printformer\Client\DestroysResources">DestroysResources</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -trait"><a href="classes/Rissc-Printformer-Util-AccessPropertiesAsArray.html"><abbr title="\Rissc\Printformer\Util\AccessPropertiesAsArray">AccessPropertiesAsArray</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -trait"><a href="classes/Rissc-Printformer-Util-BuildsQueryStrings.html"><abbr title="\Rissc\Printformer\Util\BuildsQueryStrings">BuildsQueryStrings</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -trait"><a href="classes/Rissc-Printformer-Util-BuildsResourcePaths.html"><abbr title="\Rissc\Printformer\Util\BuildsResourcePaths">BuildsResourcePaths</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -trait"><a href="classes/Rissc-Printformer-Util-UnwrapsResourceIdentifier.html"><abbr title="\Rissc\Printformer\Util\UnwrapsResourceIdentifier">UnwrapsResourceIdentifier</abbr></a></dt>
-        <dd></dd>
-            <dt class="phpdocumentor-table-of-contents__entry -trait"><a href="classes/Rissc-Printformer-Client-ListsResources.html"><abbr title="\Rissc\Printformer\Client\ListsResources">ListsResources</abbr></a></dt>
-        <dd></dd>
-    
-    </dl>
+
+
+    <h4 id="toc-interfaces">
+        Interfaces
+        <a href="packages/Rissc-Printformer.html#toc-interfaces" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <dl class="phpdocumentor-table-of-contents">
+                    <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Builder-Factory.html"><abbr title="\Rissc\Printformer\Builder\Factory">Factory</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Declaration-DeclarationClient.html"><abbr title="\Rissc\Printformer\Client\Declaration\DeclarationClient">DeclarationClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Declaration-Ingredient-IngredientClient.html"><abbr title="\Rissc\Printformer\Client\Declaration\Ingredient\IngredientClient">IngredientClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Derivative-DerivativeClient.html"><abbr title="\Rissc\Printformer\Client\Derivative\DerivativeClient">DerivativeClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Draft-DraftClient.html"><abbr title="\Rissc\Printformer\Client\Draft\DraftClient">DraftClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Factory.html"><abbr title="\Rissc\Printformer\Client\Factory">Factory</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Feed-FeedClient.html"><abbr title="\Rissc\Printformer\Client\Feed\FeedClient">FeedClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-File-FileClient.html"><abbr title="\Rissc\Printformer\Client\File\FileClient">FileClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-MasterTemplate-MasterTemplateClient.html"><abbr title="\Rissc\Printformer\Client\MasterTemplate\MasterTemplateClient">MasterTemplateClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Processing-ProcessingClient.html"><abbr title="\Rissc\Printformer\Client\Processing\ProcessingClient">ProcessingClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-ProvidesListing.html"><abbr title="\Rissc\Printformer\Client\ProvidesListing">ProvidesListing</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Resource.html"><abbr title="\Rissc\Printformer\Client\Resource">Resource</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Review-ReviewClient.html"><abbr title="\Rissc\Printformer\Client\Review\ReviewClient">ReviewClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Tenant-TenantClient.html"><abbr title="\Rissc\Printformer\Client\Tenant\TenantClient">TenantClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Theme-ThemeClient.html"><abbr title="\Rissc\Printformer\Client\Theme\ThemeClient">ThemeClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-User-UserClient.html"><abbr title="\Rissc\Printformer\Client\User\UserClient">UserClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-UserGroup-UserGroupClient.html"><abbr title="\Rissc\Printformer\Client\UserGroup\UserGroupClient">UserGroupClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Util-UtilClient.html"><abbr title="\Rissc\Printformer\Client\Util\UtilClient">UtilClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-VariableData-VariableDataClient.html"><abbr title="\Rissc\Printformer\Client\VariableData\VariableDataClient">VariableDataClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Variant-VariantClient.html"><abbr title="\Rissc\Printformer\Client\Variant\VariantClient">VariantClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-WebHook-WebHookClient.html"><abbr title="\Rissc\Printformer\Client\WebHook\WebHookClient">WebHookClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-Client-Workflow-WorkflowClient.html"><abbr title="\Rissc\Printformer\Client\Workflow\WorkflowClient">WorkflowClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -interface"><a href="classes/Rissc-Printformer-IPrintformer.html"><abbr title="\Rissc\Printformer\IPrintformer">IPrintformer</abbr></a></dt>    </dl>
+
+    <h4 id="toc-classes">
+        Classes
+        <a href="packages/Rissc-Printformer.html#toc-classes" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <dl class="phpdocumentor-table-of-contents">
+                    <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Acl-Action.html"><abbr title="\Rissc\Printformer\Acl\Action">Action</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Acl-Handler.html"><abbr title="\Rissc\Printformer\Acl\Handler">Handler</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Builder-DraftBuilder.html"><abbr title="\Rissc\Printformer\Builder\DraftBuilder">DraftBuilder</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Builder-FeedBuilder.html"><abbr title="\Rissc\Printformer\Builder\FeedBuilder">FeedBuilder</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-BadRequestHandler.html"><abbr title="\Rissc\Printformer\Client\BadRequestHandler">BadRequestHandler</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Client.html"><abbr title="\Rissc\Printformer\Client\Client">Client</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-ConcreteFactory.html"><abbr title="\Rissc\Printformer\Client\ConcreteFactory">ConcreteFactory</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Declaration-Declaration.html"><abbr title="\Rissc\Printformer\Client\Declaration\Declaration">Declaration</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Declaration-Ingredient-Ingredient.html"><abbr title="\Rissc\Printformer\Client\Declaration\Ingredient\Ingredient">Ingredient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Declaration-Ingredient-QuantifiedIngredient.html"><abbr title="\Rissc\Printformer\Client\Declaration\Ingredient\QuantifiedIngredient">QuantifiedIngredient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Declaration-Nutrition.html"><abbr title="\Rissc\Printformer\Client\Declaration\Nutrition">Nutrition</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Derivative-Derivative.html"><abbr title="\Rissc\Printformer\Client\Derivative\Derivative">Derivative</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Derivative-DerivativeType.html"><abbr title="\Rissc\Printformer\Client\Derivative\DerivativeType">DerivativeType</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Draft-Draft.html"><abbr title="\Rissc\Printformer\Client\Draft\Draft">Draft</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Draft-PageInfo.html"><abbr title="\Rissc\Printformer\Client\Draft\PageInfo">PageInfo</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Draft-ValidationResult.html"><abbr title="\Rissc\Printformer\Client\Draft\ValidationResult">ValidationResult</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Feed-Config.html"><abbr title="\Rissc\Printformer\Client\Feed\Config">Config</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Feed-Connection.html"><abbr title="\Rissc\Printformer\Client\Feed\Connection">Connection</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Feed-Feed.html"><abbr title="\Rissc\Printformer\Client\Feed\Feed">Feed</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Feed-Polling.html"><abbr title="\Rissc\Printformer\Client\Feed\Polling">Polling</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-File-File.html"><abbr title="\Rissc\Printformer\Client\File\File">File</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-MasterTemplate-AvailTemplate.html"><abbr title="\Rissc\Printformer\Client\MasterTemplate\AvailTemplate">AvailTemplate</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-MasterTemplate-GroupMember.html"><abbr title="\Rissc\Printformer\Client\MasterTemplate\GroupMember">GroupMember</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-MasterTemplate-MasterTemplate.html"><abbr title="\Rissc\Printformer\Client\MasterTemplate\MasterTemplate">MasterTemplate</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-PaginationMeta.html"><abbr title="\Rissc\Printformer\Client\PaginationMeta">PaginationMeta</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Paginator.html"><abbr title="\Rissc\Printformer\Client\Paginator">Paginator</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Processing-DraftState.html"><abbr title="\Rissc\Printformer\Client\Processing\DraftState">DraftState</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Processing-Processing.html"><abbr title="\Rissc\Printformer\Client\Processing\Processing">Processing</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Proxy.html"><abbr title="\Rissc\Printformer\Client\Proxy">Proxy</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-ResourceClient.html"><abbr title="\Rissc\Printformer\Client\ResourceClient">ResourceClient</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Review-Review.html"><abbr title="\Rissc\Printformer\Client\Review\Review">Review</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Tenant-Tenant.html"><abbr title="\Rissc\Printformer\Client\Tenant\Tenant">Tenant</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Theme-Theme.html"><abbr title="\Rissc\Printformer\Client\Theme\Theme">Theme</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-User-User.html"><abbr title="\Rissc\Printformer\Client\User\User">User</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-UserGroup-UserGroup.html"><abbr title="\Rissc\Printformer\Client\UserGroup\UserGroup">UserGroup</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Util-Client.html"><abbr title="\Rissc\Printformer\Client\Util\Client">Client</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Util-Proxy.html"><abbr title="\Rissc\Printformer\Client\Util\Proxy">Proxy</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Variant-Color.html"><abbr title="\Rissc\Printformer\Client\Variant\Color">Color</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Variant-Image.html"><abbr title="\Rissc\Printformer\Client\Variant\Image">Image</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Variant-Thumbnail.html"><abbr title="\Rissc\Printformer\Client\Variant\Thumbnail">Thumbnail</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Variant-Variant.html"><abbr title="\Rissc\Printformer\Client\Variant\Variant">Variant</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-WebHook-WebHook.html"><abbr title="\Rissc\Printformer\Client\WebHook\WebHook">WebHook</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Workflow-Workflow.html"><abbr title="\Rissc\Printformer\Client\Workflow\Workflow">Workflow</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Client-Workflow-WorkflowSubject.html"><abbr title="\Rissc\Printformer\Client\Workflow\WorkflowSubject">WorkflowSubject</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Exceptions-BadResponseException.html"><abbr title="\Rissc\Printformer\Exceptions\BadResponseException">BadResponseException</abbr></a></dt><dd>Thrown when the printformer API responds with an unexpected error status code.</dd>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Exceptions-FeatureNotEnabledException.html"><abbr title="\Rissc\Printformer\Exceptions\FeatureNotEnabledException">FeatureNotEnabledException</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Exceptions-MaintenanceException.html"><abbr title="\Rissc\Printformer\Exceptions\MaintenanceException">MaintenanceException</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Exceptions-NotFoundException.html"><abbr title="\Rissc\Printformer\Exceptions\NotFoundException">NotFoundException</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Exceptions-SuccessFalseException.html"><abbr title="\Rissc\Printformer\Exceptions\SuccessFalseException">SuccessFalseException</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Exceptions-TooManyRequestsException.html"><abbr title="\Rissc\Printformer\Exceptions\TooManyRequestsException">TooManyRequestsException</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Exceptions-ValidationException.html"><abbr title="\Rissc\Printformer\Exceptions\ValidationException">ValidationException</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Printformer.html"><abbr title="\Rissc\Printformer\Printformer">Printformer</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-Auth.html"><abbr title="\Rissc\Printformer\Url\Auth">Auth</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-Base.html"><abbr title="\Rissc\Printformer\Url\Base">Base</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-DerivativeFiles.html"><abbr title="\Rissc\Printformer\Url\DerivativeFiles">DerivativeFiles</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-DraftFiles.html"><abbr title="\Rissc\Printformer\Url\DraftFiles">DraftFiles</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-Editor.html"><abbr title="\Rissc\Printformer\Url\Editor">Editor</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-Files.html"><abbr title="\Rissc\Printformer\Url\Files">Files</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-GeneratorFactory.html"><abbr title="\Rissc\Printformer\Url\GeneratorFactory">GeneratorFactory</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-Review.html"><abbr title="\Rissc\Printformer\Url\Review">Review</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-TemplateFiles.html"><abbr title="\Rissc\Printformer\Url\TemplateFiles">TemplateFiles</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Url-TokenBuilder.html"><abbr title="\Rissc\Printformer\Url\TokenBuilder">TokenBuilder</abbr></a></dt>            <dt class="phpdocumentor-table-of-contents__entry -class"><a href="classes/Rissc-Printformer-Util-Util.html"><abbr title="\Rissc\Printformer\Util\Util">Util</abbr></a></dt>    </dl>
+
+    <h4 id="toc-traits">
+        Traits
+        <a href="packages/Rissc-Printformer.html#toc-traits" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <dl class="phpdocumentor-table-of-contents">
+            <dt class="phpdocumentor-table-of-contents__entry -trait"><a href="classes/Rissc-Printformer-Client-DestroysResources.html"><abbr title="\Rissc\Printformer\Client\DestroysResources">DestroysResources</abbr></a></dt>        <dt class="phpdocumentor-table-of-contents__entry -trait"><a href="classes/Rissc-Printformer-Client-ListsResources.html"><abbr title="\Rissc\Printformer\Client\ListsResources">ListsResources</abbr></a></dt>        <dt class="phpdocumentor-table-of-contents__entry -trait"><a href="classes/Rissc-Printformer-Util-AccessPropertiesAsArray.html"><abbr title="\Rissc\Printformer\Util\AccessPropertiesAsArray">AccessPropertiesAsArray</abbr></a></dt>        <dt class="phpdocumentor-table-of-contents__entry -trait"><a href="classes/Rissc-Printformer-Util-BuildsQueryStrings.html"><abbr title="\Rissc\Printformer\Util\BuildsQueryStrings">BuildsQueryStrings</abbr></a></dt>        <dt class="phpdocumentor-table-of-contents__entry -trait"><a href="classes/Rissc-Printformer-Util-BuildsResourcePaths.html"><abbr title="\Rissc\Printformer\Util\BuildsResourcePaths">BuildsResourcePaths</abbr></a></dt>        <dt class="phpdocumentor-table-of-contents__entry -trait"><a href="classes/Rissc-Printformer-Util-UnwrapsResourceIdentifier.html"><abbr title="\Rissc\Printformer\Util\UnwrapsResourceIdentifier">UnwrapsResourceIdentifier</abbr></a></dt>    </dl>
+
+
+
+
 
 
 
         
 
+        
         
     </article>
-                <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
+                                </section>
+                <section class="phpdocumentor-on-this-page__sidebar">
+                            
+    <section class="phpdocumentor-on-this-page__content">
+        <strong class="phpdocumentor-on-this-page__title">On this page</strong>
+
+        <ul class="phpdocumentor-list -clean">
+            <li class="phpdocumentor-on-this-page-section__title">Table Of Contents</li>
+            <li>
+                <ul class="phpdocumentor-list -clean">
+                                                                                    <li><a href="packages/Rissc-Printformer.html#toc-interfaces">Interfaces</a></li>
+                                                                <li><a href="packages/Rissc-Printformer.html#toc-classes">Classes</a></li>
+                                                                <li><a href="packages/Rissc-Printformer.html#toc-traits">Traits</a></li>
+                                                                                                </ul>
+            </li>
+
+            
+                    </ul>
+    </section>
+
+                </section>
+                            </div>
+            <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
     <section class="phpdocumentor-search-results__dialog">
         <header class="phpdocumentor-search-results__header">
             <h2 class="phpdocumentor-search-results__title">Search results</h2>
@@ -287,7 +183,6 @@
         </section>
     </section>
 </section>
-            </div>
         </div>
         <a href="packages/Rissc-Printformer.html#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
 

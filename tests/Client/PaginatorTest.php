@@ -18,11 +18,14 @@ class PaginatorTest extends TestCase
 {
     public function testPagination(): void
     {
+        $calls = [];
         $providesListing = $this->getMockBuilder(ProvidesListing::class)->getMock();
         $providesListing->expects(static::exactly(2))
             ->method('list')
-            ->withConsecutive([static::equalTo(1), static::equalTo(25)], [static::equalTo(2), static::equalTo(25)])
-            ->willReturn(new Paginator([], new PaginationMeta(1, 2, 25, 26), $providesListing));
+            ->willReturnCallback(function (int $page, int $perPage) use (&$calls, $providesListing): Paginator {
+                $calls[] = [$page, $perPage];
+                return new Paginator([], new PaginationMeta(1, 2, 25, 26), $providesListing);
+            });
 
         $paginator = new Paginator([], new PaginationMeta(1, 2, 25, 26), $providesListing);
 
@@ -31,6 +34,8 @@ class PaginatorTest extends TestCase
         foreach ($generator as $page => $entries) {
             static::assertEquals($i++, $page);
         }
+
+        static::assertEquals([[1, 25], [2, 25]], $calls);
     }
 
     public function testNext(): void

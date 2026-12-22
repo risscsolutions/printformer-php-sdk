@@ -9,11 +9,10 @@
 
 namespace Rissc\Printformer\Tests\Client\Draft;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
 use GuzzleHttp\Psr7\Response;
-use GuzzleHttp\Utils;
 use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\RequestInterface;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Client\Draft\Client;
 use Rissc\Printformer\Client\Draft\Draft;
 use Rissc\Printformer\Client\Draft\DraftClient;
@@ -201,7 +200,7 @@ class ClientTest extends TestCase
 
         static::assertEquals('PUT', $request->getMethod());
         static::assertEquals('https://printformer.test/api-ext/draft/2138r43r90fojnduewfbnwmcfgre', (string)$request->getUri());
-        static::assertEquals(['customAttributes' => ['pf-ca-test' => 123]], Utils::jsonDecode($request->getBody()->getContents(), true));
+        static::assertEquals(['customAttributes' => ['pf-ca-test' => 123]], json_decode($request->getBody()->getContents(), true));
         static::assertEquals('123abcxy', $draft->templateIdentifier);
         static::assertEquals(['pf-ca-test' => 123], $draft->customAttributes);
     }
@@ -242,7 +241,7 @@ class ClientTest extends TestCase
 
         static::assertEquals('POST', $request->getMethod());
         static::assertEquals('https://printformer.test/api-ext/draft/2138r43r90fojnduewfbnwmcfgre/replicate', (string)$request->getUri());
-        static::assertEquals(['customAttributes' => ['pf-ca-test' => 123]], Utils::jsonDecode($request->getBody()->getContents(), true));
+        static::assertEquals(['customAttributes' => ['pf-ca-test' => 123]], json_decode($request->getBody()->getContents(), true));
         static::assertEquals('fwenuzgfhueidnqe7tquqnfww', $draft->draftHash);
         static::assertEquals('123abcxy', $draft->templateIdentifier);
         static::assertEquals(['pf-ca-test' => 123], $draft->customAttributes);
@@ -271,7 +270,7 @@ class ClientTest extends TestCase
         static::assertEquals([
             'user_identifier' => 'hugz6745',
             'drafts' => ['fwenuzgfhueidnqe7tquqnfww', '2138r43r90fojnduewfbnwmcfgre'],
-            'dryRun' => false], Utils::jsonDecode($request->getBody()->getContents(), true));
+            'dryRun' => false], json_decode($request->getBody()->getContents(), true));
     }
 
     public function testPageInfo(): void

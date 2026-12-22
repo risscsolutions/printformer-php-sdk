@@ -9,7 +9,7 @@
 
 namespace Rissc\Printformer\Url;
 
-use GuzzleHttp\Psr7\Uri;
+use Rissc\Printformer\Util\Uri;
 use Rissc\Printformer\Client\Derivative\Derivative;
 
 final class DerivativeFiles extends Files
@@ -32,7 +32,7 @@ final class DerivativeFiles extends Files
 
     public function __toString(): string
     {
-        return (new Uri($this->config['base_uri']))
+        return (Uri::fromString($this->config['base_uri']))
             ->withPath($this->tokenBuilder->urlPath)
             ->withQuery(self::buildQuery([
                 'jwt' => (string)$this->tokenBuilder,

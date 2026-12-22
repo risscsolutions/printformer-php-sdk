@@ -9,10 +9,10 @@
 
 namespace Rissc\Printformer\Client\Derivative;
 
-use GuzzleHttp\ClientInterface as HTTPClient;
 use Rissc\Printformer\Client\ListsResources;
 use Rissc\Printformer\Client\Paginator;
 use Rissc\Printformer\Client\Resource;
+use Rissc\Printformer\Util\HTTPClient;
 use Rissc\Printformer\Client\ResourceClient;
 use Rissc\Printformer\Util\BuildsResourcePaths;
 
